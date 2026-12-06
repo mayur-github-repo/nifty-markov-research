@@ -119,6 +119,7 @@ steps in order. `requirements.txt` pins the versions the reports were made with.
 | `research/strategy-tracker.md`, `research/strategy_tracker.json` | every strategy's numbers, each tied to its source line |
 | `research/*.md` (others) | method notes: evidence audit, literature on Markov order selection and predictive features, option data sources |
 | `notebooks/` | the two original Colab notebooks, outputs cleared, data paths moved to one config cell |
+| `notebooks/nse_pairs_correlation_scan.py` | side study (jupytext percent format, opens as a notebook): ranks about 80 NSE stocks into pairs by the correlation of their hourly returns from Yahoo Finance. It is the first step of the pairs-trading method in [Spencer Pao's tutorial](https://github.com/SpencerPao/Quantitative_Strategies), which has no license, so none of its code is included. The registered pairs tests are rows 83, 91 and 93 |
 | `colab/` | tidied single-file versions of the notebooks, two extra Colab cells and a written review of each notebook |
 | `NOTES.md` | the dated design log |
 | `SCRIPTS.md` | one line per script, and how to read a transition table |
