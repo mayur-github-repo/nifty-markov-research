@@ -1,0 +1,3294 @@
+{
+ "title": "Strategy tracker",
+ "created": "2026-10-20",
+ "updated": "2026-12-06",
+ "audit": "Built 2026-10-20 from six read-only agents that read every row in research/roadmap.md and every results file; 1,689 extracted numbers were each found word for word on the line they cite.",
+ "sections": [
+  {
+   "id": "mine",
+   "title": "Your real-market list"
+  },
+  {
+   "id": "tradeable",
+   "title": "Paper passes you can still trade"
+  },
+  {
+   "id": "evidence",
+   "title": "Real effect, but the instrument or slot is gone"
+  },
+  {
+   "id": "watch",
+   "title": "Watch list: weaker, fading or biased"
+  },
+  {
+   "id": "killed",
+   "title": "Passed once, later killed"
+  }
+ ],
+ "mine": [],
+ "entries": [
+  {
+   "id": "T1",
+   "section": "tradeable",
+   "rows": [
+    "77",
+    "78 (C7)",
+    "81 (one cell)"
+   ],
+   "title": "Sell Monday, buy back Friday: the NIFTY weekly strangle",
+   "what_you_do": "At Monday's close, sell next week's NIFTY put and call, each about 1.5 expected moves away (the move comes from India VIX). Buy both back at Friday's close. The position never holds a weekend or an expiry day.",
+   "instrument": "NIFTY weekly options, lot of 65. Still listed; the rule needed no change when expiry moved to Tuesday.",
+   "status": "PASS on paper (row 77, 15 Oct 2026). Found on weeks already studied, so only weeks after 19 Oct 2026 are clean.",
+   "result": "Rs {w_all} a week per lot over 385 weeks, {won}% of weeks won; since 2024 Rs {w24} (t {t24}); Tuesday-expiry weeks Rs {tue} (t {tuet})",
+   "worst": "worst week Rs {worstwk}; worst run on daily marks Rs {worstrun} a lot; forward ledger, week of 2 Nov 2026: Rs -50420.73 a lot (forward paper ledger, not in this repo), a move of {x96} sigmas, the largest since March 2008; at the week of 9 Nov's position that move would lose Rs {st96} a lot",
+   "size": "{sz96} lots (row 96, 14 Nov 2026): about Rs {m96} a month in the backtest; the worst case it is sized for, the largest move since March 2008 at the week of 9 Nov's position, Rs {wc96}. Sizing by India VIX instead (row 97: 0-5 lots from a table, fewer when India VIX is high) scored better in both halves ({sc97} against {scfx97}) and cut the worst run to Rs {wr97} from Rs {wrfx97}, but earned Rs {py97} a year against Rs {pyfx97}; studied weeks, so only a candidate for future weeks",
+   "check": "Forward paper weeks, read against the backtest (the ledger itself is not in this repo). As of 6 Dec 2026: 7 weeks settled, Rs -5,812 a week on average, BELOW the backtest's lower band of Rs -1,326. The week of 2 Nov 2026, the first written on time, lost Rs -50420.73 a lot when NIFTY rallied through the sold call; the backtest's worst week was Rs {worstwk}. The four weeks since then each made money. Too early to judge either way; it is checked every week.",
+   "owner_choice": "not chosen yet",
+   "key": [
+    {
+     "id": "w_all",
+     "label": "Profit per week, all 385 weeks (Feb 2019 to Sep 2026)",
+     "value": "953.1",
+     "unit": "Rs per lot of 65",
+     "file": "results/77_monday_friday_strangle.md",
+     "line": 77,
+     "quote": "('strangle', 1.5, 'sell Mon, buy back Fri')            |     385 |     2,796.1 |    83.1 |          953.1"
+    },
+    {
+     "id": "won",
+     "label": "Weeks that made money",
+     "value": "83.1",
+     "unit": "%",
+     "file": "results/77_monday_friday_strangle.md",
+     "line": 77,
+     "quote": "('strangle', 1.5, 'sell Mon, buy back Fri')            |     385 |     2,796.1 |    83.1"
+    },
+    {
+     "id": "w24",
+     "label": "Since 2024 (138 weeks): profit per week",
+     "value": "+1,039",
+     "unit": "Rs per lot of 65",
+     "file": "results/79_short_vol_book.md",
+     "line": 77,
+     "quote": "('Monday-to-Friday strangle (row 77)', 'since 2024')               |      138 |       +1,039"
+    },
+    {
+     "id": "t24",
+     "label": "Since 2024: luck-wobble (t)",
+     "value": "4.450",
+     "unit": "",
+     "file": "results/79_short_vol_book.md",
+     "line": 77,
+     "quote": "('Monday-to-Friday strangle (row 77)', 'since 2024')               |      138 |       +1,039 | 4.450"
+    },
+    {
+     "id": "tue",
+     "label": "Tuesday-expiry weeks (Sep 2025 on): profit per week",
+     "value": "1,197.9",
+     "unit": "Rs per lot of 65",
+     "file": "results/78_day_combinations.md",
+     "line": 29,
+     "quote": "1,197.9 |     5.6 |              57 |    -15,284.6"
+    },
+    {
+     "id": "tuet",
+     "label": "Tuesday-expiry weeks: luck-wobble (t)",
+     "value": "5.6",
+     "unit": "",
+     "file": "results/78_day_combinations.md",
+     "line": 29,
+     "quote": "1,197.9 |     5.6 |              57 |    -15,284.6"
+    },
+    {
+     "id": "years",
+     "label": "Calendar years 2019-2026",
+     "value": "every calendar year positive",
+     "unit": "",
+     "file": "research/roadmap.md",
+     "line": 106,
+     "quote": "every calendar year positive"
+    },
+    {
+     "id": "worstwk",
+     "label": "Worst week (week of 9 March 2020)",
+     "value": "-23,981.0",
+     "unit": "Rs per lot",
+     "file": "results/77_monday_friday_strangle.md",
+     "line": 77,
+     "quote": "1,037.7 |      4.5 |    -23,981.0"
+    },
+    {
+     "id": "worstrun",
+     "label": "Worst losing run, marked at every daily close",
+     "value": "44,865",
+     "unit": "Rs per lot",
+     "file": "research/roadmap.md",
+     "line": 106,
+     "quote": "the worst run on daily marks Rs 44,865 against 33,829 on Fridays"
+    },
+    {
+     "id": "m4",
+     "label": "Row 79's earlier size, superseded by row 96 on 14 Nov 2026: 4 lots, profit per month",
+     "value": "17,253",
+     "unit": "Rs",
+     "file": "results/79_short_vol_book.md",
+     "line": 199,
+     "quote": "Monday-to-Friday strangle (row 77), alone | 4                   | 5             |                               17,253"
+    },
+    {
+     "id": "m4run",
+     "label": "Same earlier size (superseded): worst losing run on daily marks",
+     "value": "-179,459",
+     "unit": "Rs",
+     "file": "results/79_short_vol_book.md",
+     "line": 199,
+     "quote": "Monday-to-Friday strangle (row 77), alone | 4                   | 5             |                               17,253 |                        -179,459"
+    },
+    {
+     "id": "stops94",
+     "label": "Six stop levels tried on these weeks (row 94: 1x-3x the premium, Rs 2,500-7,500 a lot): levels that beat no stop in both halves",
+     "value": "None of the 6",
+     "unit": "",
+     "file": "results/94_stop_levels.md",
+     "line": 1,
+     "quote": "None of the 6 stop levels beat no stop on profit a year per rupee of worst run on daily marks in both"
+    },
+    {
+     "id": "legs95",
+     "label": "Closing only the threatened leg tried on these weeks (row 95: when NIFTY is half way to the strike, or when the leg's price doubles): versions that beat no exit in both halves",
+     "value": "Neither version",
+     "unit": "",
+     "file": "results/95_leg_buyback.md",
+     "line": 1,
+     "quote": "Neither version beat no exit on profit a year per rupee of worst run on daily"
+    },
+    {
+     "id": "sz96",
+     "label": "Row 96 (14 Nov 2026): T1's risk-managed size on the test capital",
+     "value": "3",
+     "unit": "lots",
+     "file": "results/96_sizing_stress.md",
+     "line": 1,
+     "quote": "The risk-managed size is 3 lots on the test capital"
+    },
+    {
+     "id": "m96",
+     "label": "At that size: backtest profit per month",
+     "value": "12,391",
+     "unit": "Rs",
+     "file": "results/96_sizing_stress.md",
+     "line": 1,
+     "quote": "in the backtest that earned about Rs 12,391"
+    },
+    {
+     "id": "wc96",
+     "label": "At that size: the worst case it is sized for (the largest move of 2008-2026 at the week of 9 Nov's position)",
+     "value": "197,837",
+     "unit": "Rs",
+     "file": "results/96_sizing_stress.md",
+     "line": 2,
+     "quote": "the largest move of 2008-2026 at today's market, costs Rs 197,837"
+    },
+    {
+     "id": "st96",
+     "label": "The largest move of 2008-2026, at the week of 9 Nov 2026's position: loss after cost",
+     "value": "65,946",
+     "unit": "Rs per lot of 65",
+     "file": "results/96_sizing_stress.md",
+     "line": 162,
+     "quote": "| S2: the largest move of 2008-2026             |    3.060 | Friday (4 days left) | 27,099 (up)      |                0.050 |              1059.080 |                      65,946"
+    },
+    {
+     "id": "x96",
+     "label": "Week of 2 Nov 2026: move in T1's sigmas, the largest of 968 weeks since March 2008",
+     "value": "3.060",
+     "unit": "sigmas",
+     "file": "results/96_sizing_stress.md",
+     "line": 102,
+     "quote": "| all weeks                                              |     968 | 25 (2.6%)                                               |                1 |                         1.850 |                  3.060"
+    },
+    {
+     "id": "wrall96",
+     "label": "Worst losing run on daily marks, backtest and forward weeks joined",
+     "value": "-50,421",
+     "unit": "Rs per lot of 65",
+     "file": "results/96_sizing_stress.md",
+     "line": 76,
+     "quote": "| both, joined in date order (decision part (i))    |             |          -50,421"
+    },
+    {
+     "id": "py97",
+     "label": "Row 97: sized by India VIX (lot table), profit a year on the test capital, all 385 weeks",
+     "value": "98,277",
+     "unit": "Rs",
+     "file": "results/97_vix_sizing.md",
+     "line": 1,
+     "quote": "The VIX book earns Rs 98,277 a year on the test capital"
+    },
+    {
+     "id": "wr97",
+     "label": "Row 97: sized by India VIX, worst losing run on daily marks",
+     "value": "68,226",
+     "unit": "Rs",
+     "file": "results/97_vix_sizing.md",
+     "line": 2,
+     "quote": "68,226"
+    },
+    {
+     "id": "pyfx97",
+     "label": "Row 97: 3 lots every week, profit a year on the test capital",
+     "value": "144,483",
+     "unit": "Rs",
+     "file": "results/97_vix_sizing.md",
+     "line": 2,
+     "quote": "3 lots every week earns Rs 144,483"
+    },
+    {
+     "id": "wrfx97",
+     "label": "Row 97: 3 lots every week, worst losing run on daily marks",
+     "value": "134,594",
+     "unit": "Rs",
+     "file": "results/97_vix_sizing.md",
+     "line": 2,
+     "quote": "with a worst run of Rs 134,594"
+    },
+    {
+     "id": "sc97",
+     "label": "Row 97: profit a year per rupee of worst run, 2019-2023 / 2024 on, sized by India VIX",
+     "value": "1.13 / 2.03",
+     "unit": "",
+     "file": "results/97_vix_sizing.md",
+     "line": 3,
+     "quote": "VIX book 1.13 / 2.03"
+    },
+    {
+     "id": "scfx97",
+     "label": "Row 97: same score, 3 lots every week",
+     "value": "1.02 / 1.55",
+     "unit": "",
+     "file": "results/97_vix_sizing.md",
+     "line": 3,
+     "quote": "3 lots 1.02 / 1.55"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "section": "tradeable",
+   "rows": [
+    "78 (C4, C6, C10)",
+    "81"
+   ],
+   "title": "Other NIFTY weekly windows: hold to expiry, or sell 2-3 trading days before it",
+   "what_you_do": "Variations of T1 that passed on Oct 2023 to Sep 2026: sell Monday and hold to expiry (C6); sell Tuesday and hold to the next Tuesday's expiry (C10); sell Friday and hold to Tuesday's expiry (C4). Row 81's strongest family sells 2 or 3 trading days before expiry and exits a day before it or holds.",
+   "instrument": "NIFTY weekly options, lot of 65. Still listed.",
+   "status": "PASS on each row's registered bar: 4 of 10 windows (row 78) and 7 of 55 (row 81). One three-year window, no train/test split.",
+   "result": "sell Mon, hold to expiry Rs {c6} a week (t {c6t}); sell Tue, hold to next expiry Rs {c10} (t {c10t}); sell Fri, hold to expiry Rs {c4} (t {c4t}); row 81: {r81n} windows pass",
+   "worst": "worst weeks Rs {c6w} / {c10w} / {c4w} (2023-26); held to expiry, row 77's sale lost Rs {tail} in its worst week (2020)",
+   "size": "not sized by rows 78 or 81",
+   "check": "Forward weeks: no ledger records these windows yet. Row 92 reconciled rows 78 and 81 (see D1). Where both place the same trade, they agree to the rupee. Their figures differ only in weeks near a holiday, a weekend session or a Monday expiry, which their day rules place differently. Holding to expiry brings back the expiry-day crash risk that T1 avoids.",
+   "owner_choice": "not chosen yet",
+   "key": [
+    {
+     "id": "c6",
+     "label": "C6 sell Monday, hold to expiry: profit per week",
+     "value": "1,248.5",
+     "unit": "Rs per lot of 65",
+     "file": "results/78_day_combinations.md",
+     "line": 26,
+     "quote": "('C6 sell Mon, hold to expiry', 1.5)    |     155 | no/no                              | 3 / 1                                        |     2,194.1 |    89.7 |            1,248.5"
+    },
+    {
+     "id": "c6t",
+     "label": "C6: luck-wobble (t), bar 3.25",
+     "value": "3.9",
+     "unit": "",
+     "file": "results/78_day_combinations.md",
+     "line": 26,
+     "quote": "89.7 |            1,248.5 |          3.9"
+    },
+    {
+     "id": "c6w",
+     "label": "C6: worst week",
+     "value": "-22,281.3",
+     "unit": "Rs per lot",
+     "file": "results/78_day_combinations.md",
+     "line": 26,
+     "quote": "1,367.1 |     2.7 |              57 |    -22,281.3"
+    },
+    {
+     "id": "c10",
+     "label": "C10 sell Tuesday, hold to next expiry: profit per week",
+     "value": "1,181.8",
+     "unit": "Rs per lot of 65",
+     "file": "results/78_day_combinations.md",
+     "line": 38,
+     "quote": "('C10 sell Tue, hold to expiry', 1.5)   |     151 | no/yes                             | 2 / 7                                        |     1,838.9 |    93.4 |            1,181.8"
+    },
+    {
+     "id": "c10t",
+     "label": "C10: luck-wobble (t), bar 3.25",
+     "value": "5.7",
+     "unit": "",
+     "file": "results/78_day_combinations.md",
+     "line": 38,
+     "quote": "93.4 |            1,181.8 |          5.7"
+    },
+    {
+     "id": "c10w",
+     "label": "C10: worst week",
+     "value": "-13,903.8",
+     "unit": "Rs per lot",
+     "file": "results/78_day_combinations.md",
+     "line": 38,
+     "quote": "1,612.5 |     6.0 |              53 |    -13,903.8"
+    },
+    {
+     "id": "c4",
+     "label": "C4 sell Friday, hold to expiry: profit per week",
+     "value": "930.2",
+     "unit": "Rs per lot of 65",
+     "file": "results/78_day_combinations.md",
+     "line": 20,
+     "quote": "('C4 sell Fri, hold to expiry', 1.5)    |     150 | yes/yes                            | 6 / 4                                        |     1,606.8 |    94.0 |              930.2"
+    },
+    {
+     "id": "c4t",
+     "label": "C4: luck-wobble (t), bar 3.25",
+     "value": "3.4",
+     "unit": "",
+     "file": "results/78_day_combinations.md",
+     "line": 20,
+     "quote": "94.0 |              930.2 |          3.4"
+    },
+    {
+     "id": "c4w",
+     "label": "C4: worst week",
+     "value": "-21,440.2",
+     "unit": "Rs per lot",
+     "file": "results/78_day_combinations.md",
+     "line": 20,
+     "quote": "1,104.9 |     4.7 |              56 |    -21,440.2"
+    },
+    {
+     "id": "r81n",
+     "label": "Row 81: windows that pass",
+     "value": "7 of 55",
+     "unit": "",
+     "file": "results/81_tminus_grid.md",
+     "line": 101,
+     "quote": "7 of 55 combinations work"
+    },
+    {
+     "id": "r81a",
+     "label": "Row 81: sell 2 trading days before a Tuesday expiry, hold to expiry: profit per week",
+     "value": "992.3",
+     "unit": "Rs per lot of 65",
+     "file": "results/81_tminus_grid.md",
+     "line": 107,
+     "quote": "-22,922.3 |          56 |                      4.0 | True               |         992.3"
+    },
+    {
+     "id": "r81at",
+     "label": "Same: luck-wobble (t)",
+     "value": "3.5",
+     "unit": "",
+     "file": "results/81_tminus_grid.md",
+     "line": 107,
+     "quote": "992.3 |     3.5 |         -9,721.9"
+    },
+    {
+     "id": "r81b",
+     "label": "Row 81: sell 2 days before a Thursday expiry, buy back 1 day before: profit per week",
+     "value": "502.1",
+     "unit": "Rs per lot of 65",
+     "file": "results/81_tminus_grid.md",
+     "line": 105,
+     "quote": "(2, 'T-1 close')  |         339 |                      1.0 | False              |     1,541.9 |    86.4 |         502.1"
+    },
+    {
+     "id": "r81bt",
+     "label": "Same: luck-wobble (t), bar 3.32",
+     "value": "8.2",
+     "unit": "",
+     "file": "results/81_tminus_grid.md",
+     "line": 105,
+     "quote": "86.4 |         502.1 |     8.2"
+    },
+    {
+     "id": "tail",
+     "label": "Row 77's sale held to expiry instead: worst week on record",
+     "value": "-110,513.9",
+     "unit": "Rs per lot",
+     "file": "results/77_monday_friday_strangle.md",
+     "line": 78,
+     "quote": "2,234.3 |      8.3 |   -110,513.9"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "section": "tradeable",
+   "rows": [
+    "60"
+   ],
+   "title": "The closing dip: sell the NIFTY straddle at 15:00, buy it back at 15:29",
+   "what_you_do": "On ordinary (non-expiry) days, sell the at-the-money NIFTY call and put at 15:00 and buy both back at 15:29.",
+   "instrument": "NIFTY weekly options. Still listed, but NSE changed how the close works on 3 Aug 2026.",
+   "status": "PASS on paper (row 60, 2 Oct 2026). Every figure is from the old 15:30 close.",
+   "result": "Rs {d} a day per lot of 75 on months no test had used (t {dt}); since 2024 Rs {d24} a day per lot of 65 (t {d24t}); losing years {lose}",
+   "worst": "worst day Rs {wday} a lot; worst run Rs {run5} at 5 lots",
+   "size": "5 lots: about Rs {m5} a month",
+   "check": "A re-test under NSE's closing auction: since 3 Aug 2026 F&O trades to 15:40 and the option close is the 15:10-15:40 average. Row 73 needs about 60 ordinary days of live data from the broker quote collector, which has not been switched on. Also, on real bid/ask quotes up to about 15:28 the sale kept only Rs {q} a day (t {qt}); the last minute has no quotes.",
+   "owner_choice": "not chosen yet",
+   "key": [
+    {
+     "id": "d",
+     "label": "Profit per day on months no test had used (Jan-Jul 2025, Jul 2026)",
+     "value": "+209",
+     "unit": "Rs per lot of 75",
+     "file": "results/60_closing_dip.md",
+     "line": 20,
+     "quote": "On ordinary days the sale held to 15:29 made Rs +209 a day after charges and the measured half-spread"
+    },
+    {
+     "id": "dt",
+     "label": "Same: luck-wobble (t), bar 2.5",
+     "value": "+3.34",
+     "unit": "",
+     "file": "results/60_closing_dip.md",
+     "line": 22,
+     "quote": "t-stat is +3.34 (the luck-wobble: how many times bigger the average is than the amount chance alone moves it)"
+    },
+    {
+     "id": "d24",
+     "label": "Since 2024 (467 days): profit per day",
+     "value": "+250",
+     "unit": "Rs per lot of 65",
+     "file": "results/79_short_vol_book.md",
+     "line": 74,
+     "quote": "|      467 |         +250 | 7.390 | 67%   |            -4,551 |          -4,551 |       +4,073 |"
+    },
+    {
+     "id": "d24t",
+     "label": "Since 2024: luck-wobble (t)",
+     "value": "7.390",
+     "unit": "",
+     "file": "results/79_short_vol_book.md",
+     "line": 74,
+     "quote": "|      467 |         +250 | 7.390 | 67%   |            -4,551 |          -4,551 |       +4,073 |"
+    },
+    {
+     "id": "lose",
+     "label": "Losing calendar years",
+     "value": "0 of 7",
+     "unit": "",
+     "file": "results/75_recent_performance.md",
+     "line": 191,
+     "quote": "losing years per strategy: dip 60 0 of 7; expiry 48 0 of 8"
+    },
+    {
+     "id": "wday",
+     "label": "Worst day (19 Apr 2022)",
+     "value": "-5,736",
+     "unit": "Rs per lot of 65",
+     "file": "results/79_short_vol_book.md",
+     "line": 83,
+     "quote": "the closing dip's worst day is Rs -5,736"
+    },
+    {
+     "id": "m5",
+     "label": "The test capital at 5 lots: profit per month",
+     "value": "15,193",
+     "unit": "Rs",
+     "file": "results/60_closing_dip.md",
+     "line": 5,
+     "quote": "5 lots of 65, row 60's 15:00-to-15:29 ordinary-day sale earns about Rs 15,193 a month on the graded months"
+    },
+    {
+     "id": "run5",
+     "label": "Same size: worst losing run (2020-2026)",
+     "value": "28,680",
+     "unit": "Rs",
+     "file": "results/60_closing_dip.md",
+     "line": 5,
+     "quote": "worst losing run on record Rs 28,680 (3% of capital)"
+    },
+    {
+     "id": "q",
+     "label": "On real bid/ask quotes to about 15:28 (63 days): profit per day",
+     "value": "+83",
+     "unit": "Rs per lot",
+     "file": "results/60_closing_dip.md",
+     "line": 476,
+     "quote": "sold at the bids and bought back at the asks, kept Rs +83 a lot a day (t 1.04, 63 days)"
+    },
+    {
+     "id": "qt",
+     "label": "Same: luck-wobble (t)",
+     "value": "1.04",
+     "unit": "",
+     "file": "results/60_closing_dip.md",
+     "line": 476,
+     "quote": "sold at the bids and bought back at the asks, kept Rs +83 a lot a day (t 1.04, 63 days)"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "section": "tradeable",
+   "rows": [
+    "48",
+    "90"
+   ],
+   "title": "The expiry-day straddle at the open (NIFTY)",
+   "what_you_do": "On expiry day, sell the at-the-money NIFTY call and put at their first traded prices at 09:15 and hold both to settlement.",
+   "instrument": "NIFTY weekly options. Still listed (expiry day is Tuesday since Sep 2025).",
+   "status": "PASS on the registered rule (row 48), not confirmed as tradeable: the profit sits in the first minute.",
+   "result": "Rs {e} per expiry day per lot of 75 (2024-26, t {et}); years positive {yrs}",
+   "worst": "at 4 lots: worst day Rs {wd4}, worst run Rs {wr4}",
+   "size": "4 lots: about Rs {m4} a month (SEBI's extra expiry-day margin not counted)",
+   "check": "Can a real order get the 09:15 first price? Sold about 60 seconds later it kept Rs {late} a day; at the 09:16 close Rs {late2}; row 90, sold at 09:16 in 2025-26: Rs {r90} (t {r90t}). Row 49: note the best bid at 09:15:00, :10, :30 and 09:16 on about 12 expiry mornings, with no order placed.",
+   "owner_choice": "not chosen yet",
+   "key": [
+    {
+     "id": "e",
+     "label": "2024-26 (124 expiry days): profit per expiry day",
+     "value": "+2,076",
+     "unit": "Rs per lot of 75",
+     "file": "results/48_expiry_day.md",
+     "line": 14,
+     "quote": "the test half (2024 on, 124 days) made Rs +2,076 a lot per"
+    },
+    {
+     "id": "et",
+     "label": "Same: luck-wobble (t), bar 2",
+     "value": "2.79",
+     "unit": "",
+     "file": "results/48_expiry_day.md",
+     "line": 15,
+     "quote": "at a t-stat of 2.79 (the average divided by its luck-wobble; above 2 is hard to get by chance)"
+    },
+    {
+     "id": "yrs",
+     "label": "Calendar years positive, 2019-2026",
+     "value": "8 of 8",
+     "unit": "",
+     "file": "results/48_expiry_day.md",
+     "line": 140,
+     "quote": "8 of 8 years finished positive after cost"
+    },
+    {
+     "id": "m4",
+     "label": "The test capital at 4 lots: profit per month",
+     "value": "35,514",
+     "unit": "Rs",
+     "file": "results/48_expiry_day.md",
+     "line": 1,
+     "quote": "It earns about Rs 35,514 a month on the test capital at 4 lots"
+    },
+    {
+     "id": "wd4",
+     "label": "Same size: worst single day",
+     "value": "101,974",
+     "unit": "Rs",
+     "file": "results/48_expiry_day.md",
+     "line": 1,
+     "quote": "worst day Rs 101,974 (10%)"
+    },
+    {
+     "id": "wr4",
+     "label": "Same size: worst losing run",
+     "value": "155,669",
+     "unit": "Rs",
+     "file": "results/48_expiry_day.md",
+     "line": 1,
+     "quote": "worst run Rs 155,669 (16%)"
+    },
+    {
+     "id": "late",
+     "label": "Sold about 60 seconds after the first print: profit per expiry day",
+     "value": "+387",
+     "unit": "Rs per lot of 75",
+     "file": "results/48_expiry_day.md",
+     "line": 4,
+     "quote": "carried over, the test half would keep about Rs +387 a lot a day at t 0.53"
+    },
+    {
+     "id": "late2",
+     "label": "Sold at the 09:16 close: profit per expiry day",
+     "value": "-72",
+     "unit": "Rs per lot of 75",
+     "file": "research/roadmap.md",
+     "line": 77,
+     "quote": "Rs -72 a day at the 09:16 close"
+    },
+    {
+     "id": "r90",
+     "label": "Row 90, sold at 09:16 (2025-26): profit per expiry day",
+     "value": "+1,275",
+     "unit": "Rs per lot of 65",
+     "file": "results/90_expiry_0916.md",
+     "line": 1,
+     "quote": "Sold at 09:16, NIFTY earns Rs +1,275 a lot per expiry day (t 1.60), worst run Rs 44,686"
+    },
+    {
+     "id": "r90t",
+     "label": "Same: luck-wobble (t), bar 2.24",
+     "value": "1.60",
+     "unit": "",
+     "file": "results/90_expiry_0916.md",
+     "line": 1,
+     "quote": "Sold at 09:16, NIFTY earns Rs +1,275 a lot per expiry day (t 1.60), worst run Rs 44,686"
+    }
+   ]
+  },
+  {
+   "id": "T5",
+   "section": "tradeable",
+   "rows": [
+    "89",
+    "90"
+   ],
+   "title": "The expiry-day straddle at the open (SENSEX)",
+   "what_you_do": "On SENSEX's weekly expiry day, sell the at-the-money call and put at their first traded prices and hold both to settlement.",
+   "instrument": "SENSEX weekly options on BSE, lot of 20. Still listed; the expiry weekday has moved more than once.",
+   "status": "PASS on the registered rule (row 89), not confirmed as tradeable: same first-print question as T4.",
+   "result": "Rs {s} per expiry day per lot of 20 (2025-26, t {st}); years positive {yrs}",
+   "worst": "at 4 lots: worst day Rs {wd}, worst run Rs {wr}",
+   "size": "4 lots: about Rs {per} per expiry day",
+   "check": "Same first-print question as T4: sold at 09:16, row 90 found Rs {r90s} per expiry day (t {r90st}). No live check is registered for SENSEX yet (row 49 covers NIFTY only).",
+   "owner_choice": "not chosen yet",
+   "key": [
+    {
+     "id": "s",
+     "label": "2025-26 (83 expiry days): profit per expiry day",
+     "value": "+2,975",
+     "unit": "Rs per lot of 20",
+     "file": "results/89_sensex_expiry_straddle.md",
+     "line": 20,
+     "quote": "TEST (2025-01 on): Rs +2,975 a lot a day, t +3.64."
+    },
+    {
+     "id": "st",
+     "label": "Same: luck-wobble (t), bar 2",
+     "value": "+3.64",
+     "unit": "",
+     "file": "results/89_sensex_expiry_straddle.md",
+     "line": 20,
+     "quote": "TEST (2025-01 on): Rs +2,975 a lot a day, t +3.64."
+    },
+    {
+     "id": "yrs",
+     "label": "Calendar years positive, 2023-2026",
+     "value": "4 of 4",
+     "unit": "",
+     "file": "results/89_sensex_expiry_straddle.md",
+     "line": 136,
+     "quote": "4 of 4 (100%) years made money: 2023 Rs +2,014 (t +2.50, 22 days)"
+    },
+    {
+     "id": "per",
+     "label": "The test capital at 4 lots: profit per expiry day",
+     "value": "11,898",
+     "unit": "Rs",
+     "file": "results/89_sensex_expiry_straddle.md",
+     "line": 1,
+     "quote": "It earns about Rs 11,898 per expiry day on the test capital at the risk-managed size"
+    },
+    {
+     "id": "wd",
+     "label": "Same size: worst single day",
+     "value": "87,520",
+     "unit": "Rs",
+     "file": "results/89_sensex_expiry_straddle.md",
+     "line": 168,
+     "quote": "The worst single day at the risk-managed size would have cost Rs 87,520 (9% of capital)"
+    },
+    {
+     "id": "wr",
+     "label": "Same size: worst losing run",
+     "value": "157,518",
+     "unit": "Rs",
+     "file": "results/89_sensex_expiry_straddle.md",
+     "line": 1,
+     "quote": "the worst run on record cost Rs 157,518 (16% of capital)"
+    },
+    {
+     "id": "r90s",
+     "label": "Row 90, sold at 09:16: profit per expiry day",
+     "value": "+425",
+     "unit": "Rs per lot of 20",
+     "file": "results/90_expiry_0916.md",
+     "line": 1,
+     "quote": "SENSEX Rs +425 (t 0.53), worst run Rs 41,362."
+    },
+    {
+     "id": "r90st",
+     "label": "Same: luck-wobble (t), bar 2.24",
+     "value": "0.53",
+     "unit": "",
+     "file": "results/90_expiry_0916.md",
+     "line": 1,
+     "quote": "SENSEX Rs +425 (t 0.53), worst run Rs 41,362."
+    }
+   ]
+  },
+  {
+   "id": "T6",
+   "section": "tradeable",
+   "rows": [
+    "23",
+    "25",
+    "63"
+   ],
+   "title": "The stock opening-auction fade (MARICO, DABUR, OBEROIRLTY, GODREJCP, TRENT)",
+   "what_you_do": "Each morning in these five stocks, trade against the opening gap at the official open (the auction price), betting the price moves back toward yesterday's close; exit at the official close.",
+   "instrument": "NSE cash stocks, Rs 2 lakh a stock, intraday.",
+   "status": "PASS on the 2022-26 holdout (row 23), weakening since; the after-holdout trades were backfilled, not live.",
+   "result": "about Rs {m} a month at Rs 2 lakh a stock (2022-26 holdout); {yrs} holdout years positive",
+   "worst": "worst run Rs {run} in the holdout; the forward ledger's worst run to 4 Dec 2026 is Rs {fwdrun}",
+   "size": "the five stocks at Rs 2 lakh each, no leverage",
+   "check": "About 10 mornings checking whether a real order fills near the auction price (row 24, not done), and an exit the discount broker allows: it squares off intraday positions at 15:00, before the official close. Fading: after the holdout Rs {fwd} a trade (t {fwdt}, backfilled); with the ledger brought to 4 Dec 2026, Rs {fwd2} a trade (t {fwd2t}) over {fwdn} trades, {post} of them dated after the 1 Oct freeze; all 165 stocks in 2026: Rs {pooled26} a trade.",
+   "owner_choice": "not chosen yet",
+   "key": [
+    {
+     "id": "m",
+     "label": "The test capital book (five stocks at Rs 2 lakh): profit per month",
+     "value": "18,622",
+     "unit": "Rs",
+     "file": "results/23_stock_holdout.md",
+     "line": 2,
+     "quote": "Rs 18,622 a month on the test capital at the risk-managed size"
+    },
+    {
+     "id": "run",
+     "label": "Worst losing run of the book",
+     "value": "56,925",
+     "unit": "Rs",
+     "file": "results/23_stock_holdout.md",
+     "line": 2,
+     "quote": "worst run Rs 56,925 (6% of capital)"
+    },
+    {
+     "id": "yrs",
+     "label": "Holdout years positive",
+     "value": "5 of 5",
+     "unit": "",
+     "file": "results/23_stock_holdout.md",
+     "line": 276,
+     "quote": "the five together made money after cost in 5 of 5 years"
+    },
+    {
+     "id": "fwd",
+     "label": "After the holdout (May-Sep 2026, backfilled): profit per trade",
+     "value": "+260",
+     "unit": "Rs per Rs 2 lakh trade",
+     "file": "research/roadmap.md",
+     "line": 53,
+     "quote": "211 forward trades, 2026-05-18 to 2026-09-25: Rs +260 a trade at Rs 2 lakh a trade after cost (t 1.75), 161 of 211 won, total Rs +54,885, worst run Rs 20,828"
+    },
+    {
+     "id": "fwdt",
+     "label": "Same: luck-wobble (t), bar 2.6",
+     "value": "1.75",
+     "unit": "",
+     "file": "research/roadmap.md",
+     "line": 53,
+     "quote": "211 forward trades, 2026-05-18 to 2026-09-25: Rs +260 a trade at Rs 2 lakh a trade after cost (t 1.75), 161 of 211 won, total Rs +54,885, worst run Rs 20,828"
+    },
+    {
+     "id": "pooled26",
+     "label": "2026 to 15 May, all 165 stocks: profit per trade",
+     "value": "-65",
+     "unit": "Rs",
+     "file": "results/23_stock_holdout.md",
+     "line": 279,
+     "quote": "the pooled 165 lost in 2026 (Rs -65 a trade over 5,120 trades) while the five kept Rs +205"
+    },
+    {
+     "id": "r63",
+     "label": "Row 63's re-read of the same five months: profit per trade",
+     "value": "+81",
+     "unit": "Rs",
+     "file": "research/roadmap.md",
+     "line": 92,
+     "quote": "The frozen five over the same months at the same cost: +81 a trade (t 0.96)"
+    },
+    {
+     "id": "fwdn",
+     "label": "Forward ledger brought to 2026-12-04 (6 Dec 2026): trades",
+     "value": "311",
+     "unit": "trades",
+     "file": "results/23_stock_holdout.md",
+     "line": 440,
+     "quote": "311 trades are in the ledger, from 2026-05-18 to 2026-12-04"
+    },
+    {
+     "id": "fwd2",
+     "label": "Same ledger: profit per trade, all five",
+     "value": "-63",
+     "unit": "Rs per Rs 2 lakh trade",
+     "file": "results/23_stock_holdout.md",
+     "line": 458,
+     "quote": "| all five together | 311      | 218 of 311 (70%)                    | -63"
+    },
+    {
+     "id": "fwd2t",
+     "label": "Same: luck-wobble (t), bar 2.6",
+     "value": "-0.44",
+     "unit": "",
+     "file": "results/23_stock_holdout.md",
+     "line": 458,
+     "quote": "| all five together | 311      | 218 of 311 (70%)                    | -63                               | -0.44"
+    },
+    {
+     "id": "fwdrun",
+     "label": "Same ledger: worst losing run, all five",
+     "value": "-85,542",
+     "unit": "Rs",
+     "file": "results/23_stock_holdout.md",
+     "line": 458,
+     "quote": "-19,439     | -85,542"
+    },
+    {
+     "id": "post",
+     "label": "Of them, dated on or after the 1 Oct 2026 freeze",
+     "value": "93",
+     "unit": "trades",
+     "file": "results/23_stock_holdout.md",
+     "line": 440,
+     "quote": "93 of them were traded on or after 2026-10-01, the freeze day"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "section": "evidence",
+   "rows": [
+    "64"
+   ],
+   "title": "The closing dip on BANKNIFTY",
+   "result": "Rs {b} a day per lot of 15 (t {bt}), 2020-24; at 13 lots about Rs {bm} a month, worst run Rs {br}",
+   "gone": "BANKNIFTY weekly options ended in November 2024.",
+   "supports": "T3 (the same dip on a second index)",
+   "key": [
+    {
+     "id": "b",
+     "label": "Profit per day, 2020-24 ordinary days",
+     "value": "+138",
+     "unit": "Rs per lot of 15",
+     "file": "results/64_banknifty_close_dip.md",
+     "line": 15,
+     "quote": "On 943 ordinary days the sale made Rs +138 a lot of 15 a day after the discount broker's charges and BANKNIFTY's own half-spread"
+    },
+    {
+     "id": "bt",
+     "label": "Luck-wobble (t), bar 2",
+     "value": "+7.66",
+     "unit": "",
+     "file": "results/64_banknifty_close_dip.md",
+     "line": 17,
+     "quote": "t-stat, the luck-wobble (how many times bigger the result is than the amount chance alone moves it), is +7.66."
+    },
+    {
+     "id": "bm",
+     "label": "The test capital at 13 lots: profit per month",
+     "value": "29,076",
+     "unit": "Rs",
+     "file": "results/64_banknifty_close_dip.md",
+     "line": 3,
+     "quote": "13 lots of 15, the 15:00-to-15:29 ordinary-day sale would have made about Rs 29,076 a month in 2020-2024"
+    },
+    {
+     "id": "br",
+     "label": "Same size: worst losing run",
+     "value": "89,414",
+     "unit": "Rs",
+     "file": "results/64_banknifty_close_dip.md",
+     "line": 3,
+     "quote": "(worst losing run Rs 89,414, 9% of capital)"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "section": "evidence",
+   "rows": [
+    "82"
+   ],
+   "title": "Monday-to-Friday strangle on BANKNIFTY, FINNIFTY and MIDCPNIFTY",
+   "result": "BANKNIFTY Rs {bn} per Rs 1 lakh of index a week (t {bnt}); MIDCPNIFTY Rs {md} (t {mdt})",
+   "gone": "Their weekly options ended in November 2024.",
+   "supports": "T1 (the same premium on other indices)",
+   "key": [
+    {
+     "id": "bn",
+     "label": "BANKNIFTY 2021-24: profit per week",
+     "value": "87.25",
+     "unit": "Rs per Rs 1 lakh of index",
+     "file": "results/82_other_weekly_options.md",
+     "line": 165,
+     "quote": "BANKNIFTY TEST 2021-01 to 2024-11 (graded) |     197 |       87.25"
+    },
+    {
+     "id": "bnt",
+     "label": "Same: luck-wobble (t)",
+     "value": "4.17",
+     "unit": "",
+     "file": "results/82_other_weekly_options.md",
+     "line": 165,
+     "quote": "197 |       87.25 | 4.17"
+    },
+    {
+     "id": "md",
+     "label": "MIDCPNIFTY 2023-24: profit per week",
+     "value": "141.90",
+     "unit": "Rs per Rs 1 lakh of index",
+     "file": "results/82_other_weekly_options.md",
+     "line": 170,
+     "quote": "MIDCPNIFTY whole 2023-01 to 2024-11        |      60 |      141.90"
+    },
+    {
+     "id": "mdt",
+     "label": "Same: luck-wobble (t)",
+     "value": "6.86",
+     "unit": "",
+     "file": "results/82_other_weekly_options.md",
+     "line": 170,
+     "quote": "60 |      141.90 | 6.86"
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "section": "evidence",
+   "rows": [
+    "76"
+   ],
+   "title": "Far out-of-the-money weekly strangle two days before a Thursday expiry",
+   "result": "Rs {k2} a week per lot of 65 (t {k2t}) in 2024-26",
+   "gone": "The slot (two trading days before a Thursday expiry) disappeared when NIFTY expiry moved to Tuesday in Sep 2025.",
+   "supports": "T1 and T2 (weekly premium without the weekend)",
+   "key": [
+    {
+     "id": "k2",
+     "label": "2024-26: profit per week",
+     "value": "1,059.7",
+     "unit": "Rs per lot of 65",
+     "file": "results/76_weekly_otm_selling.md",
+     "line": 160,
+     "quote": "1,059.7 |      4.8 |               676.5 |       3.9 |       -22,948.1"
+    },
+    {
+     "id": "k2t",
+     "label": "Same: luck-wobble (t)",
+     "value": "4.8",
+     "unit": "",
+     "file": "results/76_weekly_otm_selling.md",
+     "line": 160,
+     "quote": "1,766.3 |            1,059.7 |      4.8"
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "section": "evidence",
+   "rows": [
+    "88"
+   ],
+   "title": "Monday-to-Friday strangle pooled across five indices (a measurement)",
+   "result": "Rs {p} per Rs 1 lakh of index a week (t {pt}); calendar years positive: {py}",
+   "gone": "Only NIFTY and SENSEX still list weekly options; the indices tend to lose in the same weeks.",
+   "supports": "T1",
+   "key": [
+    {
+     "id": "p",
+     "label": "Pooled, 2016-2026: profit per week",
+     "value": "85.14",
+     "unit": "Rs per Rs 1 lakh of index",
+     "file": "results/88_pooled_strangle.md",
+     "line": 140,
+     "quote": "528 |                       2.12 |                85.14"
+    },
+    {
+     "id": "pt",
+     "label": "Same: luck-wobble (t)",
+     "value": "4.91",
+     "unit": "",
+     "file": "results/88_pooled_strangle.md",
+     "line": 140,
+     "quote": "528 |                       2.12 |                85.14 | 4.91"
+    },
+    {
+     "id": "py",
+     "label": "Calendar years positive",
+     "value": "100%",
+     "unit": "",
+     "file": "results/88_pooled_strangle.md",
+     "line": 155,
+     "quote": "of 11 (100%) calendar years were positive"
+    }
+   ]
+  },
+  {
+   "id": "W1",
+   "section": "watch",
+   "rows": [
+    "17"
+   ],
+   "title": "Turn-of-month long (NIFTY)",
+   "result": "{m}% per month-end out of sample (t {mt}); years positive {y} (8 of 12 needed); since 2024 {s24}% per month-end; 2024, 2025 and 2026 negative ({r3})",
+   "why": "Passed 3 of 4 gates; has not worked since 2024.",
+   "key": [
+    {
+     "id": "m",
+     "label": "Out of sample 2015-2026: profit per month-end",
+     "value": "+0.399",
+     "unit": "% of the index",
+     "file": "results/17_turn_of_month.md",
+     "line": 93,
+     "quote": "What this table says: out-of-sample the rule made +0.399% per event after cost over 136 events, smaller than the in-sample +0.982%; its"
+    },
+    {
+     "id": "mt",
+     "label": "Same: luck-wobble (t), bar 2",
+     "value": "+2.11",
+     "unit": "",
+     "file": "results/17_turn_of_month.md",
+     "line": 94,
+     "quote": "t-stat of +2.11 is above the bar of 2."
+    },
+    {
+     "id": "y",
+     "label": "Years positive (8 of 12 needed)",
+     "value": "7/12",
+     "unit": "",
+     "file": "results/17_turn_of_month.md",
+     "line": 268,
+     "quote": "Years with positive total net return: 7/12 (58.3%); the 60% bar is 8/12."
+    },
+    {
+     "id": "s24",
+     "label": "Since 2024 (28 month-ends): profit per event",
+     "value": "-0.259",
+     "unit": "%",
+     "file": "results/17_turn_of_month.md",
+     "line": 451,
+     "quote": "8. Recency: the last 28 events (2024-2026) average -0.259% after cost (14/28 (50.0%) positive), smaller than the whole-period +0.399%. The"
+    },
+    {
+     "id": "r3",
+     "label": "2024, 2025, 2026 negative",
+     "value": "3/3",
+     "unit": "",
+     "file": "results/17_turn_of_month.md",
+     "line": 262,
+     "quote": "Worth noticing: 3/3 of the most recent years (2024-2026) were negative after cost."
+    }
+   ]
+  },
+  {
+   "id": "W2",
+   "section": "watch",
+   "rows": [
+    "27"
+   ],
+   "title": "Overnight long decided at 15:15 (NIFTY)",
+   "result": "Rs {n} a night per lot in 2022-26, on the data it was found on; since 2024 t {s24t}; 2026 Rs {y26} a night; forward nights on file: {fw}",
+   "why": "Strong before 2024, weak since; its registered forward test needs about 250 live nights.",
+   "key": [
+    {
+     "id": "n",
+     "label": "2022-26: profit per night",
+     "value": "1,016",
+     "unit": "Rs per lot",
+     "file": "results/27_overnight_1515.md",
+     "line": 1,
+     "quote": "It earns about Rs 1,016 per night on the test capital at the risk-managed size, and the worst run on record cost Rs 154,574 (15% of capital)."
+    },
+    {
+     "id": "s24t",
+     "label": "Since 2024: luck-wobble (t)",
+     "value": "1.43",
+     "unit": "",
+     "file": "results/27_overnight_1515.md",
+     "line": 16,
+     "quote": "3.06, on 560 nights. Since 2024, the stretch closest to what the forward test will meet, it made Rs 775 a night at t-stat 1.43, which luck"
+    },
+    {
+     "id": "y26",
+     "label": "2026 to May: profit per night",
+     "value": "-328",
+     "unit": "Rs per lot",
+     "file": "results/27_overnight_1515.md",
+     "line": 77,
+     "quote": "|   2026 |                     43 | 19 of 43 (44%)           |                             -328 |"
+    },
+    {
+     "id": "fw",
+     "label": "Forward nights on file (250 needed)",
+     "value": "5 of 250",
+     "unit": "",
+     "file": "results/27_overnight_1515.md",
+     "line": 103,
+     "quote": "Scoreable nights so far: 5 of 250. Nothing passes or fails until then; stop early if the running average sits at the since-2024 level or"
+    }
+   ]
+  },
+  {
+   "id": "W3",
+   "section": "watch",
+   "rows": [
+    "44"
+   ],
+   "title": "Quarterly top-10 momentum basket (stocks)",
+   "result": "Rs {a} a year all-in on the registered stock list; on each date's own F&O list its lead over all stocks was {lead} luck-wobbles, under the 2 the gate asks for",
+   "why": "Passes only on a stock list that leaves out companies which dropped out; needs a forward record.",
+   "key": [
+    {
+     "id": "a",
+     "label": "All-in on the test capital, 2015-2021: profit per year",
+     "value": "+434,885",
+     "unit": "Rs",
+     "file": "results/44_momentum_basket.md",
+     "line": 184,
+     "quote": "| all-in       |          1,000,000 |            0 |                    +434,885 |                        289,842"
+    },
+    {
+     "id": "lead",
+     "label": "On each date's own F&O list: lead over all stocks (2 needed)",
+     "value": "0.99",
+     "unit": "",
+     "file": "results/44_momentum_basket.md",
+     "line": 29,
+     "quote": "for NIFTY. Its lead was 0.99 and 1.41 luck-wobbles, under the 2 the gate asks for."
+    }
+   ]
+  },
+  {
+   "id": "W4",
+   "section": "watch",
+   "rows": [
+    "86"
+   ],
+   "title": "Monday-to-Friday strangle on SENSEX",
+   "result": "2025-26 Rs {te} a week per lot of 20 (t {tet}) but 2023-24 Rs {tr}; since 2024 Rs {s24} (t {s24t})",
+   "why": "Failed its test because 2023-24 lost money in a thin market. Its forward paper ledger (not in this repo) started 19 Oct 2026: as of 6 Dec 2026, Rs -6,733 a week over 7 settled weeks, below the backtest's band; the week of 2 Nov, the first written on time, lost Rs -58373.99 a lot of 20 when SENSEX rallied through the sold call.",
+   "key": [
+    {
+     "id": "te",
+     "label": "2025-26: profit per week",
+     "value": "+867",
+     "unit": "Rs per lot of 20",
+     "file": "results/86_sensex_weekly.md",
+     "line": 1,
+     "quote": "TEST (2025 on) Rs +867 a week, t +2.63"
+    },
+    {
+     "id": "tet",
+     "label": "Same: luck-wobble (t)",
+     "value": "+2.63",
+     "unit": "",
+     "file": "results/86_sensex_weekly.md",
+     "line": 1,
+     "quote": "TEST (2025 on) Rs +867 a week, t +2.63"
+    },
+    {
+     "id": "tr",
+     "label": "2023-24: profit per week",
+     "value": "-658",
+     "unit": "Rs per lot of 20",
+     "file": "results/86_sensex_weekly.md",
+     "line": 1,
+     "quote": "TRAIN (2023-24) Rs -658; worst run Rs 60,755 a lot"
+    },
+    {
+     "id": "s24",
+     "label": "Since 2024: profit per week",
+     "value": "+613",
+     "unit": "Rs per lot of 20",
+     "file": "results/86_sensex_weekly.md",
+     "line": 117,
+     "quote": "since 2024                |            119 |                      +613"
+    },
+    {
+     "id": "s24t",
+     "label": "Since 2024: luck-wobble (t)",
+     "value": "1.290",
+     "unit": "",
+     "file": "results/86_sensex_weekly.md",
+     "line": 117,
+     "quote": "+613 |              1.290"
+    }
+   ]
+  },
+  {
+   "id": "K1",
+   "section": "killed",
+   "rows": [
+    "51",
+    "54",
+    "56"
+   ],
+   "title": "1:1 target and stop at 15:00 (bought put after a fall)",
+   "result": "on modelled option prices Rs {mdl} a trade (t {mdlt}); on five years of real prices Rs {r5} (t {r5t}); bought at 15:01, the fill a real order gets, Rs {f}",
+   "why": "Killed by row 56 on real option prices (1 Oct 2026). The 15:00 selling pattern is real; the closing dip (T3) is the version that pays.",
+   "key": [
+    {
+     "id": "mdl",
+     "label": "Model prices: profit per trade",
+     "value": "+101",
+     "unit": "Rs",
+     "file": "results/51_one_to_one.md",
+     "line": 6,
+     "quote": "that reach neither by 15:15 and pay charges anyway, 53.2%. That leaves Rs +101 a trade at a t-stat of 3.95 (the average divided by its luck-"
+    },
+    {
+     "id": "mdlt",
+     "label": "Model prices: luck-wobble (t)",
+     "value": "3.95",
+     "unit": "",
+     "file": "results/51_one_to_one.md",
+     "line": 6,
+     "quote": "that reach neither by 15:15 and pay charges anyway, 53.2%. That leaves Rs +101 a trade at a t-stat of 3.95 (the average divided by its luck-"
+    },
+    {
+     "id": "r5",
+     "label": "Five years of real prices: profit per trade",
+     "value": "15",
+     "unit": "Rs",
+     "file": "results/56_real_minute_options.md",
+     "line": 12,
+     "quote": "selling quotes, paid on each order, as row 62 measured it), one lot of 75 made Rs 15 a trade over 554 trades, a t-stat of 0.47 (the average"
+    },
+    {
+     "id": "r5t",
+     "label": "Same: luck-wobble (t)",
+     "value": "0.47",
+     "unit": "",
+     "file": "results/56_real_minute_options.md",
+     "line": 12,
+     "quote": "selling quotes, paid on each order, as row 62 measured it), one lot of 75 made Rs 15 a trade over 554 trades, a t-stat of 0.47 (the average"
+    },
+    {
+     "id": "f",
+     "label": "Bought at 15:01: profit per trade",
+     "value": "-51",
+     "unit": "Rs",
+     "file": "results/56_real_minute_options.md",
+     "line": 152,
+     "quote": "| the same, bought at the 15:01 close (sensitivity)     |      554 |                            57.2 |         250 of 554 (45%) |                               -51 |    -1.64 |"
+    }
+   ]
+  },
+  {
+   "id": "K2",
+   "section": "killed",
+   "rows": [
+    "36",
+    "45"
+   ],
+   "title": "Weekly short straddle held to expiry",
+   "result": "on formula prices Rs {pub} a week (t {pubt}); on real traded prices Rs {real} (t {realt})",
+   "why": "Withdrawn by row 45 (30 Sep 2026): the formula paid sellers premium the market never paid.",
+   "key": [
+    {
+     "id": "pub",
+     "label": "Formula prices, 2024 on: profit per week",
+     "value": "3,636",
+     "unit": "Rs per lot",
+     "file": "results/36_short_vol_rescore.md",
+     "line": 117,
+     "quote": "Weekly: PASS. On 124 test weeks the average week made Rs 3,636 a lot after cost, 2.33 luck-wobbles from zero, and the worst run inside the"
+    },
+    {
+     "id": "pubt",
+     "label": "Same: luck-wobble (t)",
+     "value": "2.33",
+     "unit": "",
+     "file": "results/36_short_vol_rescore.md",
+     "line": 117,
+     "quote": "Weekly: PASS. On 124 test weeks the average week made Rs 3,636 a lot after cost, 2.33 luck-wobbles from zero, and the worst run inside the"
+    },
+    {
+     "id": "real",
+     "label": "Real traded prices, 2024 on: profit per week",
+     "value": "+2,115",
+     "unit": "Rs per lot",
+     "file": "research/roadmap.md",
+     "line": 65,
+     "quote": "WITHDRAWN (2026-09-30): FAILS ON REAL TRADED PRICES. Row 45 re-priced all 376 weeks on NSE's traded close: TEST Rs +2,115 a lot a week, t 1.33; full set Rs +1,028, t 0.93."
+    },
+    {
+     "id": "realt",
+     "label": "Same: luck-wobble (t)",
+     "value": "1.33",
+     "unit": "",
+     "file": "research/roadmap.md",
+     "line": 65,
+     "quote": "WITHDRAWN (2026-09-30): FAILS ON REAL TRADED PRICES. Row 45 re-priced all 376 weeks on NSE's traded close: TEST Rs +2,115 a lot a week, t 1.33; full set Rs +1,028, t 0.93."
+    }
+   ]
+  },
+  {
+   "id": "K3",
+   "section": "killed",
+   "rows": [
+    "41"
+   ],
+   "title": "Trade the 5-day stock reversal only in falling markets",
+   "result": "the reversal earned Rs {g} more a trade in falling markets (t {gt})",
+   "why": "A filter, not a trade, and its short leg is an overnight stock short that Indian retail cannot hold.",
+   "key": [
+    {
+     "id": "g",
+     "label": "Falling minus rising markets: profit per trade",
+     "value": "+476",
+     "unit": "Rs",
+     "file": "results/41_regime_split.md",
+     "line": 85,
+     "quote": "| 5-day reversal          |                                         +476 |"
+    },
+    {
+     "id": "gt",
+     "label": "Same: luck-wobble (t)",
+     "value": "4.51",
+     "unit": "",
+     "file": "results/41_regime_split.md",
+     "line": 17,
+     "quote": "Rs 476 at +4.51 times its luck-wobble"
+    }
+   ]
+  }
+ ],
+ "others": [
+  {
+   "row": "01",
+   "name": "Two-state daily chain (today UP/DOWN -> tomorrow UP/DOWN)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "P(tomorrow UP | today UP), official close, full history",
+    "value": "57%",
+    "unit": "percent of days (probability); no cost charged",
+    "file": "NOTES.md",
+    "line": 14,
+    "quote": "P(UP|UP)=57%, P(UP|DOWN)=49%, base 53%"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "02",
+   "name": "Close-definition check (official 30-minute-average close vs tradeable last-minute close)",
+   "verdict": "NOT-A-STRATEGY",
+   "headline": {
+    "id": "h",
+    "label": "Row spread P(UP|UP) - P(UP|DOWN) on the official 30-minute-average close",
+    "value": "7.9",
+    "unit": "percentage points",
+    "file": "NOTES.md",
+    "line": 16,
+    "quote": "the row spread drops 7.9 -> 6.1 pts, still p=0.001"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "03",
+   "name": "Overnight (gap) vs session legs of the day",
+   "verdict": "MEASUREMENT",
+   "headline": {
+    "id": "h",
+    "label": "Share of days NIFTY gaps UP (tradeable prices, 2015-2026)",
+    "value": "67%",
+    "unit": "percent of days",
+    "file": "NOTES.md",
+    "line": 19,
+    "quote": "NIFTY gaps UP on 67% of days but the session (open->close) is up only 47%"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "04",
+   "name": "Overnight hold, every night (registry row 03-04)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/04_overnight_backtest.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO. It earns about Rs 59 per night on the test capital at the risk-managed size, and the worst run on record cost Rs 298,592 (30% of capital)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "05",
+   "name": "Markov chain order selection (how many past days matter)",
+   "verdict": "MEASUREMENT",
+   "headline": {
+    "id": "h",
+    "label": "Out-of-sample log-loss, daily direction 2015+ (all orders)",
+    "value": "0.692",
+    "unit": "log-loss (coin flip ln2 = 0.693)",
+    "file": "NOTES.md",
+    "line": 42,
+    "quote": "no order clearly beats order 0 (all ~0.692 vs ln2=0.693)"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "06",
+   "name": "Gap-size bands -> session",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "Sessions up after a BIG_DN gap, full sample",
+    "value": "54.6%",
+    "unit": "percent of days (base 46.9%)",
+    "file": "NOTES.md",
+    "line": 48,
+    "quote": "(BIG_DN 54.6%, BIG_UP 52.6% vs base 46.9%, p=0.002)"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "07",
+   "name": "Joint gap/session state lookup",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "Usable rows at k=1 (states with at least 50 days)",
+    "value": "14/81",
+    "unit": "rows",
+    "file": "research/roadmap.md",
+    "line": 37,
+    "quote": "k=1: 14/81 rows usable; margins +/-14"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "08",
+   "name": "Rolling 250-day window of the key probabilities",
+   "verdict": "MEASUREMENT",
+   "headline": {
+    "id": "h",
+    "label": "Gap-up share, windows ending 2016-2021",
+    "value": "65-77%",
+    "unit": "percent of days per 250-day window",
+    "file": "NOTES.md",
+    "line": 73,
+    "quote": "gap-up share sat at 65-77% for every window ending 2016-2021"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "09",
+   "name": "Conditional session at 09:15 (history and today's gap -> session)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "Direction-only test p-value (state -> session direction)",
+    "value": "p=0.13",
+    "unit": "p-value",
+    "file": "NOTES.md",
+    "line": 80,
+    "quote": "direction-only test p=0.13 (nothing), size-only test p=6e-07"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "10",
+   "name": "All-cases enumeration (3,280 gap/session cases ranked by Wilson lower bound)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "Registry result: best edge found",
+    "value": "13.1",
+    "unit": "percentage points over base rate (bar 17.4 iid / 24.3 block)",
+    "file": "research/roadmap.md",
+    "line": 39,
+    "quote": "best 13.1 vs bar 17.4/24.3; holdout 5.4 -> 2.4 pts"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "11",
+   "name": "Forward test and holdout test (the straddle case, and every case)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "Straddle case, holdout split 2023-01-01: probability on TRAIN then on TEST",
+    "value": "89.7",
+    "unit": "percent of days (TRAIN); 28 TEST days",
+    "file": "results/11_holdout_test.md",
+    "line": 59,
+    "quote": "tomorrow: gap UP   |        78 |     34.6 |     55.1 |       28 |     35.7 |     28.6 |       89.7 |      64.3 |   -25.5"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "12",
+   "name": "Null benchmark: what pure noise produces from the same search",
+   "verdict": "NOT-A-STRATEGY",
+   "headline": {
+    "id": "h",
+    "label": "Largest edge found on the REAL data",
+    "value": "13.1",
+    "unit": "percentage points over base rate",
+    "file": "results/12_null_benchmark.md",
+    "line": 9,
+    "quote": "Largest edge found anywhere: 13.1 points."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "13",
+   "name": "Kill test: the straddle case on seven other indices plus a mirror-image control",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "Instruments (of 7 outside NIFTY 50) where the case passes, and where the mirror control passes",
+    "value": "2 of 7",
+    "unit": "instruments each",
+    "file": "results/13_kill_test.md",
+    "line": 5,
+    "quote": "The case passes on 2 of 7 instruments outside NIFTY 50 while its mirror-image control"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "14",
+   "name": "Simple report: every case in one plain table",
+   "verdict": "NOT-A-STRATEGY",
+   "headline": {
+    "id": "h",
+    "label": "Trading days in the table",
+    "value": "2,789",
+    "unit": "days (2015-01-12 to 2026-05-14)",
+    "file": "results/14_simple_report.md",
+    "line": 3,
+    "quote": "2,789 trading days, 2015-01-12 to 2026-05-14."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "15",
+   "name": "Today lookup: current gap/session state and next-day odds",
+   "verdict": "NOT-A-STRATEGY",
+   "headline": {
+    "id": "h",
+    "label": "Days the odds are counted from (frozen at 2026-05-15)",
+    "value": "2,797",
+    "unit": "days (2,795 usable day-pairs)",
+    "file": "results/15_today.md",
+    "line": 7,
+    "quote": "(2,797 days, 2,795 usable day-pairs)"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "16",
+   "name": "15-minute bar memory and time-of-day rules",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/16_intraday_15min.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO. It loses about Rs 11,678 per month on the test capital at the risk-managed size, and the worst run on record cost Rs 344,229 (34% of capital)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "18",
+   "name": "Opening range: midpoint, retest and breakout (ORB), first hour to rest of day",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/18_opening_range.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO. It loses about Rs 12,329 per month on the test capital at the risk-managed size, and the worst run on record cost Rs 757,437 (76% of capital)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "19a",
+   "name": "Consolidation (box) breakout",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/19_intraday_patterns.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO. It loses about Rs 15,829 per month on the test capital at the risk-managed size, and the worst run on record cost Rs 1,012,695 (101% of capital)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "19b",
+   "name": "Failed breakout (PO3, power of three)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "15-minute bars, TEST profit per trade (205 trades)",
+    "value": "-919",
+    "unit": "Rs per trade, one lot of 75, after cost, TEST 2024-01-01 onward (-0.050% of index)",
+    "file": "results/19_intraday_patterns.md",
+    "line": 31,
+    "quote": "-919 |   -4.230 |                           -6,608 |                         -202,960"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "19c",
+   "name": "Fair value gap (FVG) re-entry",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "15-minute bars, TEST profit per trade (583 trades)",
+    "value": "-904",
+    "unit": "Rs per trade, one lot of 75, after cost, TEST 2024-01-01 onward (-0.050% of index)",
+    "file": "results/19_intraday_patterns.md",
+    "line": 32,
+    "quote": "-904 |   -4.640 |                          -18,486 |                         -532,721"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "19d",
+   "name": "Inverse fair value gap",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "15-minute bars, TEST profit per trade (63 trades): the best pattern in the file",
+    "value": "-18",
+    "unit": "Rs per trade, one lot of 75, after cost, TEST 2024-01-01 onward (-0.002% of index; t -0.050)",
+    "file": "results/19_intraday_patterns.md",
+    "line": 30,
+    "quote": "63 | 30 of 63 (48%)           |                         -0.002 |                              -18 |   -0.050 |                              -41 |                          -42,640"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "20",
+   "name": "Stock personality screen, part 1: universe and metrics",
+   "verdict": "MEASUREMENT",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/20_stock_screen.md",
+    "line": 1,
+    "quote": "Does any F&O stock show a personality that beats luck in 2010-2021? YES. 13 of 165 stocks clear the null bar. Frozen: MARICO, DABUR, OBEROIRLTY, GODREJCP, TRENT, all with the gap-fill fade at the open, cash intraday."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "21",
+   "name": "Stock personality screen, part 2: the luck test (nulls)",
+   "verdict": "MEASUREMENT",
+   "headline": {
+    "id": "h",
+    "label": "Stocks whose composite beat the registered null's bar",
+    "value": "13",
+    "unit": "of 165 stocks",
+    "file": "research/roadmap.md",
+    "line": 49,
+    "quote": "13 stocks beat the composite bar, all leaning to reversion"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "22",
+   "name": "Stock personality screen, part 3: freeze five rules (freeze A)",
+   "verdict": "MEASUREMENT",
+   "headline": {
+    "id": "h",
+    "label": "TRAIN profit per trade after cost, the five (in-sample, flattering)",
+    "value": "+0.35% to +0.69%",
+    "unit": "% a trade after cost, TRAIN 2010-2021",
+    "file": "research/roadmap.md",
+    "line": 50,
+    "quote": "TRAIN profit +0.35% to +0.69% a trade at t 8 to 18, too good to be true"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "24",
+   "name": "Stock personality screen, part 5: the spread (live auction-fill check)",
+   "verdict": "NOT-RUN",
+   "headline": {
+    "id": "h",
+    "label": "Break-even spread, MARICO (Rs 2.27 a share at the 15 May 2026 close of 841.15)",
+    "value": "0.270",
+    "unit": "% of the price",
+    "file": "results/23_stock_holdout.md",
+    "line": 405,
+    "quote": "| MARICO     | 0.270                               | 841.15"
+   },
+   "next_step": "Owner fills results/stock_spread_log.csv, one row per stock per day (results/23_stock_holdout.md lines 414-417); roadmap line 400 lists row 24 among the live open questions"
+  },
+  {
+   "row": "26",
+   "name": "Walk-forward logistic regression (ML)",
+   "verdict": "NOT-RUN",
+   "headline": null,
+   "next_step": "None scheduled; roadmap long-term step 7 asks for the feature list and pass criteria in NOTES.md first (line 171)."
+  },
+  {
+   "row": "28",
+   "name": "Volatility-scaled bands",
+   "verdict": "NOT-RUN",
+   "headline": null,
+   "next_step": "NOTES.md line 542 (early step log): the idea 'is now the highest-value next step'; no later file schedules it."
+  },
+  {
+   "row": "29",
+   "name": "Option structures vs futures for the turn-of-month rule (instrument choice)",
+   "verdict": "NOT-A-STRATEGY",
+   "headline": {
+    "id": "h",
+    "label": "Futures: mean profit per event after cost, out of sample 2015+ (133 common events)",
+    "value": "+2,390",
+    "unit": "Rs per lot of 75 per turn-of-month event",
+    "file": "results/29_structures.md",
+    "line": 387,
+    "quote": "Use NIFTY front-month futures: on the same 13% margin they made the most rupees per event (+2,390 against +2,100 for the short ATM put and"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "30",
+   "name": "Volatility forecast for premium selling",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "TEST log-loss, full model (2024-01-02 to 2026-05-18)",
+    "value": "1.0501",
+    "unit": "log-loss (lower is better); base rate 1.0986",
+    "file": "results/30_vol_forecast.md",
+    "line": 190,
+    "quote": "2. TEST log-loss: base 1.0986, lookup 1.0538, VIX-alone 1.0476, RV20-alone 1.0773, full 1.0501."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "31",
+   "name": "Rolling-window pattern persistence",
+   "verdict": "NOT-A-STRATEGY",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/31_rolling_persistence.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO. It loses about Rs 6,024 per month on the test capital at the risk-managed size, and the worst run on record cost Rs 853,628 (85% of capital)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "32",
+   "name": "HMM regimes on daily returns",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "2015+ move-size band log-loss, HMM K=3 (base rate 1.0986)",
+    "value": "1.0164",
+    "unit": "log-loss (lower is better)",
+    "file": "results/32_hmm_regimes.md",
+    "line": 286,
+    "quote": "On 2015+ the best HMM (HMM K=3) scores 1.0164 against base rate 1.0986 and RV20 1.0069; on 2024+ it scores 1.0173 against 1.0986 and 1.0337."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "33",
+   "name": "First-candle option scalp (the owner's video rule)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/33_first_candle.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO. It loses about Rs 85 per trade on the test capital at the risk-managed size, and the worst run on record cost Rs 154,514 (15% of capital)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "34",
+   "name": "Pockets of predictability across 181 NSE stocks",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/34_pockets.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO, and the profit below is on paper only. It earns about Rs 24,770 per month on the test capital at the risk-managed size, and the worst run on record cost Rs 137,719 (14% of capital)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "35",
+   "name": "Monthly short 5% out-of-the-money strangle",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/35_monthly_strangle.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO. It earns about Rs 834 per month on the test capital at the risk-managed size, and the worst run on record cost Rs 186,355 (19% of capital)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "37",
+   "name": "Cross-sectional short-term reversal on 181 stocks (Medallion-shaped test)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "Best out-of-sample variant (5-day sort, 5-day hold), gross annual Sharpe 2015-2022 (bar is above 1)",
+    "value": "0.87",
+    "unit": "annual Sharpe, gross",
+    "file": "results/37_cross_sectional_reversal.md",
+    "line": 128,
+    "quote": "the best out-of-sample variant is B5 with a gross Sharpe of 0.87 and a break-even cost of 0.1430% per round trip"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "38",
+   "name": "Cross-sectional reversal in single-stock futures (decile version)",
+   "verdict": "NOT-RUN",
+   "headline": {
+    "id": "h",
+    "label": "Registered spread assumptions for the futures version",
+    "value": "0.05% and 0.10%",
+    "unit": "% per round trip",
+    "file": "research/roadmap.md",
+    "line": 67,
+    "quote": "an explicit single-stock-futures spread assumption of 0.05% and 0.10% RT, shown side by side"
+   },
+   "next_step": "None registered; the idea was adapted as row 85, which failed"
+  },
+  {
+   "row": "39",
+   "name": "Any trade inside the first-hour range (small target, wide stop)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "Futures, best of 48 (short, target 30, stop 60): TEST profit per trade",
+    "value": "-762",
+    "unit": "Rs per trade, one NIFTY lot of 75, after cost, 1,549 TEST days 2020 to 2026-05",
+    "file": "results/39_range_trade.md",
+    "line": 119,
+    "quote": "1010/1549 (65%)                     |                                      -762 |                                              -15457 |      1 |                1212024 | no"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "40",
+   "name": "HMM with intraday realised volatility, as forecaster and as the sigma for row 77's strikes",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/40_hmm_rv_sigma.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO. As a forecaster of tomorrow's move size the two-input HMM beats base rate, RV20, intraday RV in both periods,"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "42",
+   "name": "Monthly reversal (Jegadeesh 1990) on 181 NSE stocks",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "Long-short reversal, out of sample 2015-2022: gross profit per month",
+    "value": "0.290",
+    "unit": "% a month, gross",
+    "file": "results/42_monthly_reversal.md",
+    "line": 81,
+    "quote": "| A         | OOS      |         85 |             0.290 |        2.831 |     0.94 | 44/85 (51.8%)"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "43",
+   "name": "Intraday short straddle on real option prices (10:16 to 15:15)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/43_real_straddle.md",
+    "line": 1,
+    "quote": "Does selling the intraday straddle make money on REAL prices, after cost? NO. Not proven: it earns about Rs 28,380 a month on the test capital at the risk-managed size (4 lots); the worst run cost Rs 107,406 (11%)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "46",
+   "name": "Chart-structure matching (similar past mornings -> the afternoon)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/46_chart_match.md",
+    "line": 1,
+    "quote": "Does matching today's chart structure to history work, after cost? NO. It loses about Rs 6,646 per month on the test capital at the risk-managed size (1 lot), and the worst run on record cost Rs 636,242 (64% of capital)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "47",
+   "name": "Search for any profitable target and stop in NIFTY futures",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/47_find_combination.md",
+    "line": 1,
+    "quote": "Is there any target-and-stop combination that makes money after cost? NO. Best on 2015-19 (short from 10:16, target 1%, stop 0.5%): loses Rs 11,134 a month on the test capital in 2020-26, worst run Rs 960,482 (96% of capital)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "49",
+   "name": "Live fill check at the expiry-day open (no order placed)",
+   "verdict": "NOT-RUN",
+   "headline": {
+    "id": "h",
+    "label": "Registered bar: average 10-second best bid within this of NSE's official open",
+    "value": "0.75",
+    "unit": "Rs per leg",
+    "file": "research/roadmap.md",
+    "line": 78,
+    "quote": "the average 10-second best bid is within Rs 0.75 a leg of the official open"
+   },
+   "next_step": "Log best bid at 09:15:10, 09:15:30 and 09:16:00 each morning and compare with NSE's official open that evening (research/roadmap.md row 49); results/57_first_print.md l.381-382 names it the only way to settle the first print"
+  },
+  {
+   "row": "50",
+   "name": "Sell options at the close, buy back next morning",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/50_overnight_decay.md",
+    "line": 1,
+    "quote": "Does selling options at the close and buying back next morning make money on REAL prices, after cost? NO."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "52",
+   "name": "What intraday options cost a buyer; the first print; three buyer signals re-scored",
+   "verdict": "MEASUREMENT",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/52_option_economics.md",
+    "line": 1,
+    "quote": "What does it really cost to buy an at-the-money NIFTY option for an hour, after the gamma pays some of it back? About Rs 24 a lot on an"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "53",
+   "name": "Expiry-day pinning to the biggest open-interest strike (max pain)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/53_pinning.md",
+    "line": 1,
+    "quote": "Does NIFTY pin to the biggest open-interest strike on expiry day, and does that make money after cost? NO."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "55",
+   "name": "Does late-day selling reverse overnight?",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/55_late_selling_overnight.md",
+    "line": 1,
+    "quote": "Does late-day selling reverse overnight, and does buying it make money after cost? NO."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "57",
+   "name": "First print minute by minute, and the 09:16 expiry-day straddle (NIFTY)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/57_first_print.md",
+    "line": 1,
+    "quote": "Does selling 60 seconds late, at the 09:16 bar's first trade, make money after cost? NO. The at-the-money call bought back at 09:30 makes Rs"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "58",
+   "name": "Stock screen freeze B: corrected gap-fill null",
+   "verdict": "MEASUREMENT",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/58_refreeze.md",
+    "line": 1,
+    "quote": "Under the corrected gap-fill test, which F&O stocks show a personality in 2010-2021? 9 of 165 clear luck's bar. Freeze B: MARICO, DABUR, GODREJCP, OBEROIRLTY, TRENT, all with the gap-fill fade at the open, cash intraday."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "59",
+   "name": "Stock screen freeze C: residual-gap trend, overnight in stock futures",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/23b_stock_holdout.md",
+    "line": 1,
+    "quote": "Do the frozen residual-gap rules (freeze C) make money on 2022-2026, data they never saw, after cost? NO: none passes, and what little they make sits on NSE's averaged close and auction open, not a personality."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "61",
+   "name": "The 15:00 pattern as a sold call",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/60_closing_dip.md",
+    "line": 3,
+    "quote": "Does selling the call on the 15:00 selling signal? NO."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "62",
+   "name": "Real bid-ask spread, and whether the closing dip shows in the quotes",
+   "verdict": "MEASUREMENT",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/62_real_spread.md",
+    "line": 1,
+    "quote": "Is the real bid-ask on an at-the-money NIFTY option at the close smaller than the Rs 0.50 a side every option test assumed? YES."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "65",
+   "name": "NIFTY weekly skew as a forecast of the week's realised volatility",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/65_vol_skew.md",
+    "line": 1,
+    "quote": "Does NIFTY's skew help forecast the week's volatility beyond the at-the-money price? NO."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "66",
+   "name": "Put premium against call premium at matched distance (25-delta skew trade)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/65_vol_skew.md",
+    "line": 3,
+    "quote": "Once the direction is hedged out, is the out-of-the-money put dearer than the call after cost? NO."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "67",
+   "name": "Giordano RAAM and AAM after publication",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/67_giordano.md",
+    "line": 1,
+    "quote": "Does Giordano's ranked model beat its benchmark after cost on the months after it was published? NO."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "68",
+   "name": "Giordano's ranking engine on Indian ETFs",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "Sharpe ratio after cost over the Nifty 1D Rate, TEST Jan 2019 to Aug 2026",
+    "value": "0.49",
+    "unit": "Sharpe ratio",
+    "file": "results/67_giordano.md",
+    "line": 73,
+    "quote": "luck-wobbles on Jan 2019 to Aug 2026. It was 0.02 above (0.49 against 0.47), +0.07 wobbles: indistinguishable from luck, so row 68 fails."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "69",
+   "name": "Does NIFTY's skew predict next week's return? (clean re-test, 2009-2019)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/69_skew_return.md",
+    "line": 1,
+    "quote": "Does NIFTY's skew predict next week's return on 2009-2018, years never used for this question? NO."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "70",
+   "name": "Closing dip on SENSEX weekly options",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/70_sensex_close_dip.md",
+    "line": 1,
+    "quote": "Does SENSEX's at-the-money straddle also fall into the close enough to pay a seller after cost? NO."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "71",
+   "name": "The owner's Colab probability machine (cells 25 and 29) at every minute",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/71_colab_probability.md",
+    "line": 1,
+    "quote": "Does trading the Colab machine's probabilities make money after option cost on 2020-2026, against random minutes? NO."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "72",
+   "name": "09:20 gap-up put (retest on BANKNIFTY)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/72_gapup_put.md",
+    "line": 1,
+    "quote": "Is it working? NO. On BANKNIFTY, data never read for this state, the 09:20 gap-up short hit its target first on 53.9% of 191 trades, +0.26 luck-wobbles from the 53% it needed; more than +2 were needed."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "73",
+   "name": "Closing dip re-test under NSE's closing auction (from 2026-08-03)",
+   "verdict": "NOT-RUN",
+   "headline": {
+    "id": "h",
+    "label": "Registered bar: t-stat either cell must beat (two cells)",
+    "value": "2.24",
+    "unit": "t (luck-wobble)",
+    "file": "research/roadmap.md",
+    "line": 102,
+    "quote": "either cell makes money after cost with t above 2.24 (two cells)"
+   },
+   "next_step": "Grade once at least 60 ordinary days are on file, and again at 120 (research/roadmap.md row 73)"
+  },
+  {
+   "row": "74",
+   "name": "What NSE's closing auction changes for the other strategies",
+   "verdict": "NOT-RUN",
+   "headline": {
+    "id": "h",
+    "label": "NSE's F&O segment now trades to this time (fact row 74 would check against NSE's own circulars; web-sourced, validate)",
+    "value": "15:40",
+    "unit": "India clock time",
+    "file": "research/roadmap.md",
+    "line": 103,
+    "quote": "the F&O segment trading to 15:40"
+   },
+   "next_step": "(5) propose what each affected strategy's rule should become, as proposed registry rows, not graded (research/roadmap.md row 74)"
+  },
+  {
+   "row": "75",
+   "name": "Does recent performance predict the next month? (timing rule on the project's own strategies)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/75_recent_performance.md",
+    "line": 1,
+    "quote": "Does a strategy's last few months tell you whether to trade it next month? NO. On months it never saw, the rule 'trade it next month only if"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "79",
+   "name": "The short-volatility book: closing-dip straddle, Monday-to-Friday strangle and expiry-day straddle, pooled",
+   "verdict": "MEASUREMENT",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/79_short_vol_book.md",
+    "line": 1,
+    "quote": "How much can the three short-volatility trades carry together on the test capital, on paper? 2 lots of each, set by margin, not risk: about Rs"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "80",
+   "name": "HMM calm/wild switch on the short-volatility trades",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/80_hmm_switch.md",
+    "line": 1,
+    "quote": "Does an HMM calm/wild switch make the short-volatility trades better after cost, beyond a plain India VIX rule? NO. It made them worse: the"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "83",
+   "name": "Pairs and ratio mean reversion on NSE futures",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/83_pairs.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO (0 of 2 cells pass). Index pair loses Rs 8,739 a month on the test capital, worst run Rs 807,174; stock book (too big for the test capital) earns Rs 52,858 a month, worst run Rs 2,182,704."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "84",
+   "name": "Sell NIFTY premium after an India VIX spike",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/84_vix_spike.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO (TEST luck-wobble 0.89, the gate needs 2). It earns about Rs 2,397 per month on the test capital at the risk-managed size, and the worst run on record cost Rs 150,204 (15% of capital)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "85",
+   "name": "Weekly reversal in single-stock futures, 3 best and 3 worst (Medallion-shaped, retail size)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/85_stock_futures_reversal.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO. On TEST the six-name book loses about Rs 4 a week with Rs 1 lakh a leg (t -0.00), worst run Rs 348,461; six legs need about Rs 11.7 lakh of margin, more than the test capital."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "87",
+   "name": "A crash plan for row 77: a stop at twice the premium and a bought wing",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/87_crash_plan.md",
+    "line": 1,
+    "quote": "Does a crash plan make the Monday-to-Friday strangle safer for its cost? NO. Measured as profit a year per rupee of worst run on daily"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "91",
+   "name": "Owner's correlation-matrix pairs idea as a registered test",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/91_corr_pairs.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO. The correlation-picked pairs book loses Rs 241 a month on the test capital (risk-managed, Rs 1 lakh a leg), worst run Rs 129,754; BANKNIFTY/FINNIFTY fails (t -1.51)."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "93",
+   "name": "Intraday pairs on 15-minute bars (the owner's correlation idea at its own speed)",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/93_intraday_pairs.md",
+    "line": 1,
+    "quote": "Is it working after cost? NO. On the test capital at Rs 1 lakh a leg, cell 1 loses Rs 14,005 a month, worst run Rs 1,159,768; cell 2 loses Rs 6,044, worst run Rs 544,257."
+   },
+   "next_step": ""
+  },
+  {
+   "row": "94",
+   "name": "Six stop levels for T1 (row 77): 1x-3x the premium, Rs 2,500-7,500 a lot",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/94_stop_levels.md",
+    "line": 1,
+    "quote": "Is a stop working after cost? NO. None of the 6 stop levels beat no stop on profit a year per rupee of worst run on daily marks in both"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "95",
+   "name": "Buy back only T1's threatened leg (row 77): by the index or by the leg's price",
+   "verdict": "FAIL",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/95_leg_buyback.md",
+    "line": 1,
+    "quote": "Is closing only the threatened leg working after cost? NO. Neither version beat no exit on profit a year per rupee of worst run on daily"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "96",
+   "name": "How many lots of T1 (row 77) survive a week like 2 Nov 2026: sizing for weeks worse than the backtest",
+   "verdict": "MEASUREMENT",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/96_sizing_stress.md",
+    "line": 1,
+    "quote": "Is T1 safe at the 4 lots the tracker carried? NO. The risk-managed size is 3 lots on the test capital: in the backtest that earned about Rs 12,391"
+   },
+   "next_step": ""
+  },
+  {
+   "row": "97",
+   "name": "Size T1 (row 77) by India VIX: a 0-5 lot table read each Monday, against 3 lots every week",
+   "verdict": "PASS-CAVEATED",
+   "headline": {
+    "id": "h",
+    "label": "headline",
+    "value": "",
+    "unit": "",
+    "file": "results/97_vix_sizing.md",
+    "line": 1,
+    "quote": "Is sizing T1 by India VIX working after cost? YES. The VIX book earns Rs 98,277 a year on the test capital with a worst run on daily marks of Rs"
+   },
+   "next_step": "forward weeks: 97_vix_sizing.py reports both books on every settled ledger week"
+  }
+ ],
+ "index": [
+  {
+   "row": "01",
+   "name": "Two-state daily chain (today UP/DOWN -> tomorrow UP/DOWN)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "02",
+   "name": "Close-definition check (official 30-minute-average close vs tradeable last-minute close)",
+   "verdict": "NOT-A-STRATEGY",
+   "where": "section 7"
+  },
+  {
+   "row": "03",
+   "name": "Overnight (gap) vs session legs of the day",
+   "verdict": "MEASUREMENT",
+   "where": "section 7"
+  },
+  {
+   "row": "04",
+   "name": "Overnight hold, every night (registry row 03-04)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "05",
+   "name": "Markov chain order selection (how many past days matter)",
+   "verdict": "MEASUREMENT",
+   "where": "section 7"
+  },
+  {
+   "row": "06",
+   "name": "Gap-size bands -> session",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "07",
+   "name": "Joint gap/session state lookup",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "08",
+   "name": "Rolling 250-day window of the key probabilities",
+   "verdict": "MEASUREMENT",
+   "where": "section 7"
+  },
+  {
+   "row": "09",
+   "name": "Conditional session at 09:15 (history and today's gap -> session)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "10",
+   "name": "All-cases enumeration (3,280 gap/session cases ranked by Wilson lower bound)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "11",
+   "name": "Forward test and holdout test (the straddle case, and every case)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "12",
+   "name": "Null benchmark: what pure noise produces from the same search",
+   "verdict": "NOT-A-STRATEGY",
+   "where": "section 7"
+  },
+  {
+   "row": "13",
+   "name": "Kill test: the straddle case on seven other indices plus a mirror-image control",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "14",
+   "name": "Simple report: every case in one plain table",
+   "verdict": "NOT-A-STRATEGY",
+   "where": "section 7"
+  },
+  {
+   "row": "15",
+   "name": "Today lookup: current gap/session state and next-day odds",
+   "verdict": "NOT-A-STRATEGY",
+   "where": "section 7"
+  },
+  {
+   "row": "16",
+   "name": "15-minute bar memory and time-of-day rules",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "17",
+   "name": "Turn-of-month long",
+   "verdict": "PARTIAL",
+   "where": "W1"
+  },
+  {
+   "row": "18",
+   "name": "Opening range: midpoint, retest and breakout (ORB), first hour to rest of day",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "19a",
+   "name": "Consolidation (box) breakout",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "19b",
+   "name": "Failed breakout (PO3, power of three)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "19c",
+   "name": "Fair value gap (FVG) re-entry",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "19d",
+   "name": "Inverse fair value gap",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "20",
+   "name": "Stock personality screen, part 1: universe and metrics",
+   "verdict": "MEASUREMENT",
+   "where": "section 7"
+  },
+  {
+   "row": "21",
+   "name": "Stock personality screen, part 2: the luck test (nulls)",
+   "verdict": "MEASUREMENT",
+   "where": "section 7"
+  },
+  {
+   "row": "22",
+   "name": "Stock personality screen, part 3: freeze five rules (freeze A)",
+   "verdict": "MEASUREMENT",
+   "where": "section 7"
+  },
+  {
+   "row": "23",
+   "name": "Stock opening-auction fade, five stocks: holdout 2022-2026 (freeze A)",
+   "verdict": "PASS-CAVEATED",
+   "where": "T6"
+  },
+  {
+   "row": "24",
+   "name": "Stock personality screen, part 5: the spread (live auction-fill check)",
+   "verdict": "NOT-RUN",
+   "where": "section 7"
+  },
+  {
+   "row": "25",
+   "name": "Stock personality screen, part 6: forward ledger of the five frozen fades",
+   "verdict": "MEASUREMENT",
+   "where": "T6"
+  },
+  {
+   "row": "26",
+   "name": "Walk-forward logistic regression (ML)",
+   "verdict": "NOT-RUN",
+   "where": "section 7"
+  },
+  {
+   "row": "27",
+   "name": "Conditional overnight at 15:15 (long after an up-so-far day)",
+   "verdict": "NOT-RUN",
+   "where": "W2"
+  },
+  {
+   "row": "28",
+   "name": "Volatility-scaled bands",
+   "verdict": "NOT-RUN",
+   "where": "section 7"
+  },
+  {
+   "row": "29",
+   "name": "Option structures vs futures for the turn-of-month rule (instrument choice)",
+   "verdict": "NOT-A-STRATEGY",
+   "where": "section 7"
+  },
+  {
+   "row": "30",
+   "name": "Volatility forecast for premium selling",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "31",
+   "name": "Rolling-window pattern persistence",
+   "verdict": "NOT-A-STRATEGY",
+   "where": "section 7"
+  },
+  {
+   "row": "32",
+   "name": "HMM regimes on daily returns",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "33",
+   "name": "First-candle option scalp (the owner's video rule)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "34",
+   "name": "Pockets of predictability across 181 NSE stocks",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "35",
+   "name": "Monthly short 5% out-of-the-money strangle",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "36",
+   "name": "Weekly short ATM straddle held to expiry (withdrawn)",
+   "verdict": "WITHDRAWN",
+   "where": "K2"
+  },
+  {
+   "row": "37",
+   "name": "Cross-sectional short-term reversal on 181 stocks (Medallion-shaped test)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "38",
+   "name": "Cross-sectional reversal in single-stock futures (decile version)",
+   "verdict": "NOT-RUN",
+   "where": "section 7"
+  },
+  {
+   "row": "39",
+   "name": "Any trade inside the first-hour range (small target, wide stop)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "40",
+   "name": "HMM with intraday realised volatility, as forecaster and as the sigma for row 77's strikes",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "41",
+   "name": "Do our signals work better in a falling market? (regime filter)",
+   "verdict": "PASS-CAVEATED",
+   "where": "K3"
+  },
+  {
+   "row": "42",
+   "name": "Monthly reversal (Jegadeesh 1990) on 181 NSE stocks",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "43",
+   "name": "Intraday short straddle on real option prices (10:16 to 15:15)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "44",
+   "name": "Quarterly equal-weight top-10 momentum basket",
+   "verdict": "PASS-CAVEATED",
+   "where": "W3"
+  },
+  {
+   "row": "45",
+   "name": "Check of rows 35 and 36 model premiums against real traded prices",
+   "verdict": "FAIL",
+   "where": "K2"
+  },
+  {
+   "row": "46",
+   "name": "Chart-structure matching (similar past mornings -> the afternoon)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "47",
+   "name": "Search for any profitable target and stop in NIFTY futures",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "48",
+   "name": "Expiry-day straddle sold at the open (NIFTY)",
+   "verdict": "PASS-CAVEATED",
+   "where": "T4"
+  },
+  {
+   "row": "49",
+   "name": "Live fill check at the expiry-day open (no order placed)",
+   "verdict": "NOT-RUN",
+   "where": "section 7"
+  },
+  {
+   "row": "50",
+   "name": "Sell options at the close, buy back next morning",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "51",
+   "name": "1:1 target and stop at any time of day (the 15:00 put after a fall)",
+   "verdict": "PASS-CAVEATED",
+   "where": "K1"
+  },
+  {
+   "row": "52",
+   "name": "What intraday options cost a buyer; the first print; three buyer signals re-scored",
+   "verdict": "MEASUREMENT",
+   "where": "section 7"
+  },
+  {
+   "row": "53",
+   "name": "Expiry-day pinning to the biggest open-interest strike (max pain)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "54",
+   "name": "The 15:00 selling pattern, forward and live (bought put)",
+   "verdict": "WITHDRAWN",
+   "where": "K1"
+  },
+  {
+   "row": "55",
+   "name": "Does late-day selling reverse overnight?",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "56",
+   "name": "15:00 pattern and intraday straddle on five years of real minute option prices",
+   "verdict": "FAIL",
+   "where": "K1"
+  },
+  {
+   "row": "57",
+   "name": "First print minute by minute, and the 09:16 expiry-day straddle (NIFTY)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "58",
+   "name": "Stock screen freeze B: corrected gap-fill null",
+   "verdict": "MEASUREMENT",
+   "where": "section 7"
+  },
+  {
+   "row": "59",
+   "name": "Stock screen freeze C: residual-gap trend, overnight in stock futures",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "60",
+   "name": "Closing dip: sell the 15:00 straddle, buy it back at 15:29 (NIFTY)",
+   "verdict": "PASS-CAVEATED",
+   "where": "T3"
+  },
+  {
+   "row": "61",
+   "name": "The 15:00 pattern as a sold call",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "62",
+   "name": "Real bid-ask spread, and whether the closing dip shows in the quotes",
+   "verdict": "MEASUREMENT",
+   "where": "section 7"
+  },
+  {
+   "row": "63",
+   "name": "The open-fade basket: strongest TRAIN faders, graded on forward months",
+   "verdict": "FAIL",
+   "where": "T6"
+  },
+  {
+   "row": "64",
+   "name": "Closing dip on BANKNIFTY weekly options",
+   "verdict": "PASS-CAVEATED",
+   "where": "E1"
+  },
+  {
+   "row": "65",
+   "name": "NIFTY weekly skew as a forecast of the week's realised volatility",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "66",
+   "name": "Put premium against call premium at matched distance (25-delta skew trade)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "67",
+   "name": "Giordano RAAM and AAM after publication",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "68",
+   "name": "Giordano's ranking engine on Indian ETFs",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "69",
+   "name": "Does NIFTY's skew predict next week's return? (clean re-test, 2009-2019)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "70",
+   "name": "Closing dip on SENSEX weekly options",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "71",
+   "name": "The owner's Colab probability machine (cells 25 and 29) at every minute",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "72",
+   "name": "09:20 gap-up put (retest on BANKNIFTY)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "73",
+   "name": "Closing dip re-test under NSE's closing auction (from 2026-08-03)",
+   "verdict": "NOT-RUN",
+   "where": "section 7"
+  },
+  {
+   "row": "74",
+   "name": "What NSE's closing auction changes for the other strategies",
+   "verdict": "NOT-RUN",
+   "where": "section 7"
+  },
+  {
+   "row": "75",
+   "name": "Does recent performance predict the next month? (timing rule on the project's own strategies)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "76",
+   "name": "Selling far out-of-the-money weekly NIFTY options at a sigma distance",
+   "verdict": "PARTIAL",
+   "where": "E3"
+  },
+  {
+   "row": "77",
+   "name": "Sell Monday, buy back Friday (NIFTY weekly strangle)",
+   "verdict": "PASS-CAVEATED",
+   "where": "T1"
+  },
+  {
+   "row": "78",
+   "name": "Ten entry/exit weekday combinations for selling NIFTY weeklies (last three years)",
+   "verdict": "PARTIAL",
+   "where": "T1"
+  },
+  {
+   "row": "79",
+   "name": "The short-volatility book: closing-dip straddle, Monday-to-Friday strangle and expiry-day straddle, pooled",
+   "verdict": "MEASUREMENT",
+   "where": "section 7"
+  },
+  {
+   "row": "80",
+   "name": "HMM calm/wild switch on the short-volatility trades",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "81",
+   "name": "T-minus-x grid for selling NIFTY weeklies (Thursday and Tuesday expiry calendars)",
+   "verdict": "PARTIAL",
+   "where": "T1"
+  },
+  {
+   "row": "82",
+   "name": "Row 77's Monday-to-Friday strangle on BANKNIFTY, FINNIFTY and MIDCPNIFTY weeklies",
+   "verdict": "PASS-CAVEATED",
+   "where": "E2"
+  },
+  {
+   "row": "83",
+   "name": "Pairs and ratio mean reversion on NSE futures",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "84",
+   "name": "Sell NIFTY premium after an India VIX spike",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "85",
+   "name": "Weekly reversal in single-stock futures, 3 best and 3 worst (Medallion-shaped, retail size)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "86",
+   "name": "Row 77's rule on SENSEX weekly options (BSE)",
+   "verdict": "FAIL",
+   "where": "W4"
+  },
+  {
+   "row": "87",
+   "name": "A crash plan for row 77: a stop at twice the premium and a bought wing",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "88",
+   "name": "The Monday-to-Friday strangle across five indices, pooled",
+   "verdict": "MEASUREMENT",
+   "where": "E4"
+  },
+  {
+   "row": "89",
+   "name": "Expiry-day straddle sold at the open on SENSEX weekly options",
+   "verdict": "PASS-CAVEATED",
+   "where": "T5"
+  },
+  {
+   "row": "90",
+   "name": "Expiry-day straddle sold at 09:16 (SENSEX and NIFTY 2025-2026)",
+   "verdict": "FAIL",
+   "where": "T4"
+  },
+  {
+   "row": "91",
+   "name": "Owner's correlation-matrix pairs idea as a registered test",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "92",
+   "name": "Audit: why rows 78 and 81 give two results for the Friday-to-Monday strangle under Tuesday expiry",
+   "verdict": "NOT-A-STRATEGY",
+   "where": "D1"
+  },
+  {
+   "row": "93",
+   "name": "Intraday pairs on 15-minute bars (the owner's correlation idea at its own speed)",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "94",
+   "name": "Six stop levels for T1 (row 77): 1x-3x the premium, Rs 2,500-7,500 a lot",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "95",
+   "name": "Buy back only T1's threatened leg (row 77): by the index or by the leg's price",
+   "verdict": "FAIL",
+   "where": "section 7"
+  },
+  {
+   "row": "96",
+   "name": "How many lots of T1 (row 77) survive a week like 2 Nov 2026: sizing for weeks worse than the backtest",
+   "verdict": "MEASUREMENT",
+   "where": "section 7"
+  },
+  {
+   "row": "97",
+   "name": "Size T1 (row 77) by India VIX: a 0-5 lot table read each Monday, against 3 lots every week",
+   "verdict": "PASS-CAVEATED",
+   "where": "section 7"
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "D1",
+   "title": "The Friday-to-Monday sale under Tuesday expiry: rows 78 and 81, reconciled by row 92",
+   "text": "Row 78's C5 (sell Friday, buy back Monday, Tuesday-expiry weeks) made Rs {c5} a week (t {c5t}); row 81's T-2 to T-1 cell made Rs {t21} (t {t21t}). Row 92 (20 Oct 2026) rebuilt both week by week. Both figures are right by their own rules, and neither script has a coding error. In {nm} weeks the two rows make the same trade, to the rupee. The other {nh} weeks of each are holiday weeks, when the week's contract expired on a Monday or Monday was shut. There row 78 held the next week's contract and made Rs {l78} in all; row 81 traded Thursday to Friday instead and made Rs {g81}. Those weeks of row 78 explain Rs {gp78} of the Rs {gap} a week gap. On the {nm} weeks both rows place the same Friday-to-Monday trade it made Rs {rec} a week (t {rect}): Rs {y25} a week on 2025 expiries and Rs {y26} on 2026 expiries; worst week Rs {worst}. That figure is reported, not graded: both rows had already read those weeks. Six holiday weeks are too few to say which way of handling them is better.",
+   "key": [
+    {
+     "id": "c5",
+     "label": "Row 78 C5, Tuesday-expiry weeks: profit per week",
+     "value": "283.0",
+     "unit": "Rs per lot of 65",
+     "file": "results/78_day_combinations.md",
+     "line": 23,
+     "quote": "-0.1 |                       -199.8 |    -0.7 |                       283.0 |     1.7 |              56 |"
+    },
+    {
+     "id": "c5t",
+     "label": "Same: luck-wobble (t)",
+     "value": "1.7",
+     "unit": "",
+     "file": "results/78_day_combinations.md",
+     "line": 23,
+     "quote": "                 -199.8 |    -0.7 |                       283.0 |     1.7 |              56 |    -22,80"
+    },
+    {
+     "id": "t21",
+     "label": "Row 81 T-2 to T-1, Tuesday-expiry weeks: profit per week",
+     "value": "397.6",
+     "unit": "Rs per lot of 65",
+     "file": "results/81_tminus_grid.md",
+     "line": 105,
+     "quote": "-8,892.0 |          56 |                      3.0 | True               |         397.6"
+    },
+    {
+     "id": "t21t",
+     "label": "Same: luck-wobble (t)",
+     "value": "3.1",
+     "unit": "",
+     "file": "results/81_tminus_grid.md",
+     "line": 105,
+     "quote": "397.6 |     3.1 |         -3,937.8"
+    },
+    {
+     "id": "nh",
+     "label": "Holiday weeks in which the two rules trade differently",
+     "value": "6",
+     "unit": "weeks of each row's 56",
+     "file": "results/92_reconcile_78_81.md",
+     "line": 1,
+     "quote": "they part only in 6 holiday weeks"
+    },
+    {
+     "id": "nm",
+     "label": "Weeks both rows trade the same way (same days, contract, strikes and prices)",
+     "value": "50",
+     "unit": "weeks",
+     "file": "results/92_reconcile_78_81.md",
+     "line": 1,
+     "quote": "The other 50 weeks agree"
+    },
+    {
+     "id": "l78",
+     "label": "Row 78 in those holiday weeks (next week's contract, 11 days out): result in all",
+     "value": "-6,273",
+     "unit": "Rs per lot of 65",
+     "file": "results/92_reconcile_78_81.md",
+     "line": 1,
+     "quote": "held next week's contract (Rs -6,273)"
+    },
+    {
+     "id": "g81",
+     "label": "Row 81 in those holiday weeks (Thursday to Friday, no weekend): result in all",
+     "value": "+148",
+     "unit": "Rs per lot of 65",
+     "file": "results/92_reconcile_78_81.md",
+     "line": 5,
+     "quote": "row 81 held a Thursday-to-Friday trade there instead (Rs +148 in all)"
+    },
+    {
+     "id": "gap",
+     "label": "The gap, row 81's average minus row 78's",
+     "value": "114.7",
+     "unit": "Rs a week",
+     "file": "results/92_reconcile_78_81.md",
+     "line": 117,
+     "quote": "| gap: row 81's Rs +397.6 minus row 78's Rs +283.0                  |      56 |       114.7 |"
+    },
+    {
+     "id": "gp78",
+     "label": "Part of the gap from row 78's six holiday weeks",
+     "value": "112.0",
+     "unit": "Rs a week",
+     "file": "results/92_reconcile_78_81.md",
+     "line": 116,
+     "quote": "| row 78's own weeks (next week's contract), with the sign reversed |       6 |       112.0 |"
+    },
+    {
+     "id": "rec",
+     "label": "The 50 matched weeks, reconciled (reported, not graded): profit per week",
+     "value": "+442.4",
+     "unit": "Rs per lot of 65 after cost",
+     "file": "results/92_reconcile_78_81.md",
+     "line": 1,
+     "quote": "Rs +442.4 a week after cost (t 3.2)"
+    },
+    {
+     "id": "rect",
+     "label": "Same: luck-wobble (t)",
+     "value": "3.2",
+     "unit": "",
+     "file": "results/92_reconcile_78_81.md",
+     "line": 1,
+     "quote": "Rs +442.4 a week after cost (t 3.2)"
+    },
+    {
+     "id": "y25",
+     "label": "Matched weeks with a 2025 expiry (17 weeks): profit per week",
+     "value": "301.4",
+     "unit": "Rs per lot of 65",
+     "file": "results/92_reconcile_78_81.md",
+     "line": 127,
+     "quote": "| 2025          |      17 |    94.1 |     301.4 | 5.0 |"
+    },
+    {
+     "id": "y26",
+     "label": "Matched weeks with a 2026 expiry (33 weeks): profit per week",
+     "value": "515.0",
+     "unit": "Rs per lot of 65",
+     "file": "results/92_reconcile_78_81.md",
+     "line": 128,
+     "quote": "| 2026          |      33 |    90.9 |     515.0 | 2.5 |"
+    },
+    {
+     "id": "worst",
+     "label": "Matched weeks: worst week",
+     "value": "-3,937.8",
+     "unit": "Rs per lot of 65",
+     "file": "results/92_reconcile_78_81.md",
+     "line": 129,
+     "quote": "| all           |      50 |    92.0 |     442.4 | 3.2 |     -3,937.8 |"
+    }
+   ]
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2026-10-20",
+   "change": "Tracker created: every row of the roadmap placed in a section; nothing on the owner's list yet.",
+   "owner_words": "make a document where I will ask you to add the strategies which I think which I can do in the real market, and you know, so that we can keep track of successful strategies. And its data."
+  },
+  {
+   "date": "2026-10-20",
+   "change": "D1 updated with row 92's reconciliation (results/92_reconcile_78_81.md): rows 78 and 81 differ only in 6 holiday weeks; the 50 weeks both trade the same way give Rs +442.4 a week (t 3.2). Row 92 added to the row index (section 8). No other entry changed.",
+   "owner_words": ""
+  },
+  {
+   "date": "2026-10-22",
+   "change": "Row 93 added to section 7 and the row index: intraday pairs on 15-minute bars FAIL in both cells (results/93_intraday_pairs.md). No other entry changed.",
+   "owner_words": ""
+  },
+  {
+   "date": "2026-10-24",
+   "change": "The owner closed the pairs line after three registered tests failed (rows 83, 91, 93; all in section 7). No entry changed.",
+   "owner_words": "Close the pairs line. Nothing more on pairs for now."
+  },
+  {
+   "date": "2026-11-03",
+   "change": "First runs of both forward paper ledgers: weeks of 19 and 26 Oct written late (backfilled). NIFTY Rs +1,097 and SENSEX Rs +1,178 a lot a week on average; added to T1 and W4.",
+   "owner_words": "Yes, run them"
+  },
+  {
+   "date": "2026-11-07",
+   "change": "Stock-fade forward ledger (row 25) brought up to date: eod2_data pulled to 2026-10-23 (GitHub's newest), 40 new trades; all five now Rs +151 a trade (t 1.07) over 251 trades, 33 dated after the 1 Oct freeze. Added to T6; row 25's extracts re-quoted to the rewritten report.",
+   "owner_words": "Yes, update it"
+  },
+  {
+   "date": "2026-11-07",
+   "change": "Row 94 added to sections 7 and 8 (FAIL): none of six stop levels on T1 (1x-3x the premium, Rs 2,500-7,500 a lot) beat no stop on profit a year per rupee of worst run in both halves, and every level earned less a week. A line under T1's numbers points to it; row 94 is in the extracts. No other entry changed.",
+   "owner_words": "Yes, register 94"
+  },
+  {
+   "date": "2026-11-07",
+   "change": "Row 95 added to sections 7 and 8 (FAIL): closing only T1's threatened leg, by the index or by the leg's price, did not beat no exit in both halves; the price version cut the average losing week (-2,008 against -2,628) by adding losing weeks (90 against 65). A line under T1's numbers points to it; row 95 is in the extracts. No other entry changed.",
+   "owner_words": "Register draft A"
+  },
+  {
+   "date": "2026-11-14",
+   "change": "Both forward ledgers run (Sat 14 Nov, 01:17 IST). The week of 2 Nov settled: NIFTY Rs -50,420.73 a lot of 65 and SENSEX Rs -58,373.99 a lot of 20, after both indices rallied through the sold call; both ledgers now read BELOW what their backtests expect over 3 weeks. The week of 9 Nov was sold (entries on time) and waits for Friday 13 Nov's close. T1's check and worst-on-record and W4's text re-quoted to the rewritten reports and the new ledger lines. No other entry changed.",
+   "owner_words": "update"
+  },
+  {
+   "date": "2026-11-14",
+   "change": "T2's check no longer says to reconcile rows 78 and 81 first: row 92 did that on 20 Oct (see D1). Section 6 is renamed from 'Open disagreements between tests' to 'Disagreements between tests', since D1 is settled. No number changed.",
+   "owner_words": "Yes, fix them"
+  },
+  {
+   "date": "2026-11-14",
+   "change": "Row 96 added to sections 7 and 8 (MEASUREMENT) and to the extracts: how many lots of T1 survive a week like 2 Nov 2026. T1's size is now 3 lots on the test capital (was 4, row 79): the joined real-price worst run is Rs 50,421 a lot and the week of 2 Nov's move, the largest since March 2008 (3.06 sigmas), would lose Rs 65,946 a lot at the week of 9 Nov's position; both allow 3 lots. T1's size and worst-on-record now quote results/96_sizing_stress.md; row 79's 4-lot figures are kept, relabelled as superseded. No other entry changed.",
+   "owner_words": "yes, register the sizing test as row 96"
+  },
+  {
+   "date": "2026-11-14",
+   "change": "Row 97 added to sections 7 and 8 (PASS-CAVEATED) and to the extracts: sizing T1 by India VIX (a 0-5 lot table from row 96's stress move) beat 3 lots every week on profit a year per rupee of worst run in both halves (1.13 / 2.03 against 1.02 / 1.55) and halved the worst run (68,226 against 134,594), but earned about a third less (98,277 against 144,483 a year); studied weeks, so only a candidate for future weeks. T1's size stays 3 lots; its size line now mentions row 97. No other entry changed.",
+   "owner_words": "yes, register the VIX sizing test as row 97"
+  },
+  {
+   "date": "2026-11-16",
+   "change": "Weekly ledger run (Monday 16 Nov 2026). The week of 9 Nov settled on time: NIFTY +2,422 a lot of 65, SENSEX +2,837 a lot of 20. T1 'fwd' and 'fwdband' and W4 'fwd' re-quoted from line 1-2 of results/77_ledger.md and results/86_ledger.md: 4 settled weeks, NIFTY Rs -11,451 a week against a lower band of Rs -2,062 (still BELOW), SENSEX Rs -13,295 against Rs -2,135 (still BELOW). No new week lost more than the week of 2 Nov, so no new key; 'fwdwk' unchanged. No other entry changed.",
+   "owner_words": "run the ledgers on Monday evening"
+  },
+  {
+   "date": "2026-12-06",
+   "change": "Ledger run (Sunday 6 Dec 2026), the first since the scheduled run of 16 Nov. Three weeks settled: 16 Nov (on time) NIFTY +1,259 a lot of 65, SENSEX -895 a lot of 20; 23 Nov (written late, marked backfilled) NIFTY +2,094, SENSEX +4,418; 30 Nov (on time, written on the Sunday after its week) NIFTY +1,768, SENSEX +2,529. T1 'fwd' and 'fwdband' and W4 'fwd' re-quoted from lines 1-2 of results/77_ledger.md and results/86_ledger.md: 7 settled weeks, NIFTY Rs -5,812 a week against a lower band of Rs -1,326 (still BELOW), SENSEX Rs -6,733 against Rs -1,402 (still BELOW). T1 'check' and W4 'why' now dated 6 Dec. No new week lost more than the week of 2 Nov, so 'fwdwk' is unchanged. 97_vix_sizing.py re-run: lines 1-3 unchanged; its forward table now has 7 weeks. T6's stock ledger brought to 2026-12-04 (25_stock_forward.py --pull --save; eod2_data 04c645452f to 747177e52e): 60 new trades, 311 in all, Rs -63 a trade (t -0.44), 93 of them on or after the 1 Oct freeze; T6 'fwdn', 'fwd2', 'fwd2t' and 'post' re-quoted from lines 440 and 458 of results/23_stock_holdout.md, and a new key 'fwdrun' (the ledger's worst losing run, Rs -85,542, deeper than the holdout's Rs 56,925) added to T6's worst-on-record text. The pull deleted 7 and renamed 22 eod2 files; none is in row 20's 2021-12-31 F&O list. No other entry changed.",
+   "owner_words": "today is 6 dec, lets check resut of untersted last few weeks"
+  }
+ ]
+}

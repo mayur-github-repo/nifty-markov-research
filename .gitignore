@@ -1,0 +1,15 @@
+.venv/
+data/
+work/
+scratch/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+*.csv
+*.csv.gz
+*.parquet
+*.zip
+*.joblib
+*.npy
+kaggle.json
